@@ -1,0 +1,51 @@
+{
+ "status": {
+  "last_poll": 1798382855,
+  "checked": 59,
+  "checked_x": 0,
+  "last_x": 1798381916
+ },
+ "pushes": [
+  {
+   "title": "Numes 免费 DeepSeek V4.1 Flash API（1M 上下文，免绑卡）",
+   "url": "https://x.com/ThrexeL/status/2136757320872788192",
+   "why": "12月26日新帖，官网模型页已核实：deepseek/deepseek-v4.1-flash:free 输入输出均 Free，1,048,576 上下文、65,536 最大输出，OpenAI 兼容端点 https://api.numes.ai/api/v1，支持 OpenCode，可作现有 MaaS 之外的免费备用线路。",
+   "note": "门槛：注册 Numes 并验证邮箱即可生成 API key，:free 路由免绑卡、不自动续费、不会回落到付费供应；免费请求可能限速。模型页：https://numes.ai/models/deepseek/deepseek-v4.1-flash:free 截止：未公布，免费额度随时可能调整。",
+   "tags": [
+    "X",
+    "DeepSeek",
+    "免费API",
+    "OpenCode"
+   ],
+   "ts": 1798379229,
+   "source": "x"
+  },
+  {
+   "title": "Kiro 新用户免费升 Pro 送 10000 积分（需绑卡验证，慎）",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201241260",
+   "why": "圣诞活动：新用户升级 Pro 订单可能免单并送 10000 积分，可用 Claude 模型；原帖实测 2233 卡可过，国内卡账单地址填国内地址",
+   "note": "门槛：新用户、海外 IP 支付、绑卡且卡内需约 20 美元余额过验证；只有结账显示 0 元才付款，付完立刻关自动续费。评论有拒付、无免单、20 美元冻结/扣款、积分延迟到账，官方活动不含国内、可能不发积分。截止：原帖未写，圣诞活动疑临近结束",
+   "tags": [
+    "Kiro",
+    "Claude",
+    "免费积分",
+    "绑卡"
+   ],
+   "ts": 1798378498,
+   "source": "xiaoheihe"
+  },
+  {
+   "title": "Codex 额度第三次重置（12月28日早上8点前）",
+   "url": "https://www.xiaoheihe.cn/",
+   "why": "小黑盒多帖印证的重置消息，额度用不完的可以放开跑",
+   "note": "门槛：无 · 截止：12月28日 08:00 前",
+   "tags": [
+    "Codex",
+    "额度重置"
+   ],
+   "ts": 1798378277,
+   "source": "xiaoheihe"
+  }
+ ],
+ "digests": []
+}
