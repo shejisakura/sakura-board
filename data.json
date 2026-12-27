@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798384012,
-  "checked": 89,
-  "checked_x": 0,
-  "last_x": 1798383716
+  "last_poll": 1798385837,
+  "checked": 118,
+  "checked_x": 44,
+  "last_x": 1798385815
  },
  "pushes": [
+  {
+   "note": "门槛：仅邮箱验证，免绑卡，未见手机号/地区限制。坑：没 root、只能跑 1 个应用、自定义域名付费、每天 500 CPU 秒上限、每月约 10GB 流量（评论称用完停机）；条款禁止代理/隧道，别拿来跑节点。平台 2026 年 10 月中才上线，稳定性未验证，重要数据另备。截止：官网称无期限，变更至少提前 60 天邮件通知。",
+   "source": "x",
+   "tags": [
+    "免费服务器",
+    "Uppcoder",
+    "免绑卡",
+    "2GB"
+   ],
+   "title": "Uppcoder Spark 长期免费 2GB 小机器（免绑卡，1 应用+1 数据库）",
+   "url": "https://x.com/ShuaiMilo/status/2136794146300133432",
+   "why": "12月26日新帖且官网定价页已核实：Spark €0 永久免费档，1 个常驻应用+1 个数据库，2GB 内存/2GB 磁盘/1 核，带网页 VS Code、终端、SSH 和 HTTPS 地址；另一帖（12月27日免费服务器实测清单）也列为真在跑。适合挂网站/API/机器人/状态页，可作 Altare 之外的免费备用。领取：https://portal.uppcoder.com 注册验证邮箱后选 Spark 点 Start free，再在 Stacks 里 Create。",
+   "ts": 1798385901
+  },
   {
    "title": "Numes 免费 DeepSeek V4.1 Flash API（1M 上下文，免绑卡）",
    "url": "https://x.com/ThrexeL/status/2136757320872788192",
