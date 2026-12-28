@@ -2,7 +2,7 @@
  "status": {
   "last_poll": 1798463144,
   "checked": 60,
-  "checked_x": 0,
+  "checked_x": 10,
   "last_x": 1798463144
  },
  "pushes": [
@@ -242,6 +242,18 @@
   }
  ],
  "digests": [
+  {
+   "title": "Codex App 插件与 Skills 完整指南：Plugin 是能力包，Skill 是操作手册",
+   "url": "https://x.com/ffg95477791/article/2071413225594257606",
+   "why": "按角色选装插件/Skill，并讲清两者分工；适合给 Codex 配 Gmail、Figma、Chrome 等能力前先看分层，避免乱装。",
+   "tags": [
+    "Codex",
+    "插件",
+    "Skill"
+   ],
+   "source": "x",
+   "ts": 1798464101
+  },
   {
    "title": "dsh-Go：手机端聚合 DSH/Codex/反重力/Gemini CLI 的开源客户端",
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
