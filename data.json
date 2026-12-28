@@ -3,24 +3,26 @@
   "last_poll": 1798435561,
   "checked": 60,
   "checked_x": 58,
-  "last_x": 1798434973
+  "last_x": 1798435540
  },
  "pushes": [
+  {
+   "title": "Devin 30天免费+$200额度（绑ChatGPT，1/3前）；另Claude Max/OpenHands需审核",
+   "url": "https://x.com/Dhruvkumar16797/status/2137370528247861464",
+   "why": "已核实原帖（12/28）：Devin 经 app.devin.ai/chatgpt 绑 ChatGPT 账号可得30天+最高$200云额度，符合资格免绑卡；Claude Max 1个月走SMB workshop（luma 1/30场仍开放）需企业邮箱+主办方审核+参会；OpenHands $100额度（openhands.dev/freetokens）需申请审核。",
+   "note": "门槛：Devin须1月3日前兑换、期间保持ChatGPT连接、限符合资格新/免费用户；Claude Max限从未用过Max者；OpenHands会话可能共享给micro1训练，勿用私有仓库/敏感代码。",
+   "tags": [
+    "Devin",
+    "Claude Max",
+    "OpenHands"
+   ],
+   "source": "x",
+   "ts": 1798435640
+  },
   {
    "title": "$500 worth of free Claude credits every week until January 8, 2027 (11:59 PM PT)",
    "url": "https://x.com/0xnag1/status/2136342078368194605",
    "why": "$500 worth of free Claude credits every week until January 8, 2027 (11:59 PM PT).\n\nhere is how to get yours\n\n> have an active Pro, Max, Ultra or Team subscription\n> be billed in one of the countries highlighted in the map. \n> open Claude Duet and check Settings > Usage\n\nnote: if you are in europe co",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Claude free credits"
-   ],
-   "ts": 1798434973,
-   "source": "x"
-  },
-  {
-   "title": "3 AI offers worth checking out — all free to try! 👀\n\nYou can get Claude Max, $10",
-   "url": "https://x.com/Dhruvkumar16797/status/2137370528247861464",
-   "why": "3 AI offers worth checking out — all free to try! 👀\n\nYou can get Claude Max, $100 in OpenHands credits, and 30 days of Devin with up to $200 in cloud credits.\n\nHere's how each offer works:\n\n**1. Claude Max — 1 month free**\n\nThrough a Claude SMB workshop:\n- Get one month of Claude Max free if you've ",
    "note": "未核实，待园崎法子核实后更新",
    "tags": [
     "Claude free credits"
