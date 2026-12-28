@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798429355,
-  "checked": 60,
+  "last_poll": 1798430284,
+  "checked": 120,
   "checked_x": 46,
-  "last_x": 1798429355
+  "last_x": 1798430261
  },
  "pushes": [
+  {
+   "title": "VPSNerds 圣诞年付 VPS：$18/年起，续费同价，至 2027-01-02",
+   "url": "https://x.com/zjcpzz/status/2137166403174359375",
+   "why": "官网已核实：Cloud VPS $18/年起、年付续费同价，活动至 2027-01-02 或售罄；帖子列 1核1GB/25GB $18、2核4GB/80GB $21、2核4GB/100GB NVMe $26、3核8GB/256GB NVMe $30，均称 7TB 月流量、免费 IPv4。官网：https://vpsnerds.com/christmas-specials/",
+   "note": "官网现由 Server44 品牌展示（VPSNerds Pty Ltd 运营）；云服务器激活后仅 30 分钟内可退款。具体可选机房（含是否有日本）、支付方式与大陆下单风控未在官网页核实，下单前先确认机房与付款通道，勿默认可作日本节点。原帖无评论反馈。",
+   "tags": [
+    "VPS",
+    "优惠",
+    "年付"
+   ],
+   "source": "x",
+   "ts": 1798430325
+  },
   {
    "title": "圣诞 VPS 优惠汇总：云悠日本/香港 ¥99.99/年（12月29日截止）、CloudCone $14.24/年起",
    "url": "https://x.com/shenghouxuyao/status/2136667679130001697",
