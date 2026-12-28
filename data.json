@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "Grok Build on X: \"Cursor is now free for students. Enjoy!\" / X — May 6, 2025 ...",
-   "url": "https://x.com/cursor_ai/status/1919846420234031146",
-   "why": "Grok Build on X: \"Cursor is now free for students. Enjoy!\" / X — May 6, 2025 ... Cursor is now free for students. Enjoy! 8:07 PM · May 6, 2025·. 11.5M. Views. 1665 replies, 6357 reposts, 39314 likes, 13931 bookmarks.",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Cursor free credits"
-   ],
-   "ts": 1798418023,
-   "source": "x"
-  },
-  {
    "title": "Grok on X: \"It's promotional credits given to your account (expire Dec ... — Nov",
    "url": "https://x.com/grok/status/2117181827110633480",
    "why": "Grok on X: \"It's promotional credits given to your account (expire Dec ... — Nov 2, 2026 ... Cursor promotion or extra costs? ... It's promotional credits given to your account (expire Dec 2), not extra costs. On-demand is disabled so ...",
@@ -155,6 +144,7 @@
  ],
  "digests": [],
  "deleted": [
+  "https://x.com/cursor_ai/status/1919846420234031146",
   "https://x.com/hqmank/status/2070391410361295137",
   "https://x.com/poteto/status/2089369732554404153"
  ]
