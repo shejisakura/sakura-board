@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798448162,
-  "checked": 60,
+  "last_poll": 1798449962,
+  "checked": 120,
   "checked_x": 22,
   "last_x": 1798448140
  },
  "pushes": [
+  {
+   "title": "Antigravity Apps：远程模式一句话做网页应用并免费上线",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201412566",
+   "why": "反重力新增部署能力：远程智能体写好并部署应用，直接给可分享 HTTPS 网址，带数据库和 Google 登录，不用自己配服务器。符合条件账号最多 10 个免费在线应用，对你做小站/小工具是现成的免费托管选项。",
+   "note": "门槛：仅个人账号 Google AI Pro/Ultra，免费版、AI Plus、工作/学校账号不可用，免费额度还看账号与地区资格；不用信用卡，免费档单区域、每服务最多 1 实例。入口在 Antigravity 切 Remote 模式后让它做应用并发布、连接 Google Cloud，本地会话不可用。帖内未提截止时间，评论区无翻车反馈；你家庭组 Pro 是否算个人 Pro 需实测。",
+   "tags": [
+    "反重力",
+    "Antigravity",
+    "免费部署",
+    "Google AI Pro"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798449986
+  },
   {
    "title": "Regolo.ai免费试用30天每天100万Token免绑卡；另Vercel AI Gateway每月$5免费层",
    "url": "https://x.com/yuanhuizhe/status/2137360083738829132",
