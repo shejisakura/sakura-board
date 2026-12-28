@@ -243,6 +243,18 @@
  ],
  "digests": [
   {
+   "title": "有缓存输入为什么频繁压缩上下文反而更省：32K 上下文做 3D 道具只耗 3% 限额",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201297961",
+   "why": "79 条评论讨论上下文长度与注意力/额度关系，高赞观点：长上下文不等于强，频繁压缩保注意力；对 Codex/DSH 省额度有直接参考。",
+   "tags": [
+    "Codex",
+    "上下文",
+    "省额度"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798464135
+  },
+  {
    "title": "开源远程控制 kuku：跨平台远控、持久终端与 MCP 网关（约 6MB 静态 agent）",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201399774",
    "why": "无桌面 Linux 服务器可跑，专为 Claude Code/Codex/Gemini CLI 与 tmux 优化；评论提醒 P2P 可能被 NAT4 挡、中继体验需实测。",
