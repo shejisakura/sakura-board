@@ -1,11 +1,22 @@
 {
  "status": {
-  "last_poll": 1798451761,
+  "last_poll": 1798451848,
   "checked": 60,
-  "checked_x": 0,
-  "last_x": 1798451740
+  "checked_x": 30,
+  "last_x": 1798451848
  },
  "pushes": [
+  {
+   "title": "Gemini真是太拟人了，都有点怀疑它的干活质量了",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201381523",
+   "why": "做了个系统稳定性压测，熬到现在跟他说我要睡觉了，让延长测试时间。测试期间就当暖气用。结果跟我这么回复。Gemini的拟人程度之高的我都有点不信任它了[cube_小鸡]",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "homepage"
+   ],
+   "ts": 1798451848,
+   "source": "xiaoheihe"
+  },
   {
    "title": "dsh-connect-doubao：DSH 接入豆包电脑版额度，仓库开放贡献",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201432628",
