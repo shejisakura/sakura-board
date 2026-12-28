@@ -1,11 +1,99 @@
 {
  "status": {
-  "last_poll": 1798421807,
-  "checked": 120,
-  "checked_x": 34,
-  "last_x": 1798421807
+  "last_poll": 1798423700,
+  "checked": 59,
+  "checked_x": 30,
+  "last_x": 1798423700
  },
  "pushes": [
+  {
+   "title": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = ",
+   "url": "https://x.com/nicbstme/status/2136648764404433020",
+   "why": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = 105.6 million GPU-hours.\n\nAt SemiAnalysis’ estimated cost of owning the hardware ($2.31/GPU-hour), that’s ~$244M for a single run. At Oracle’s list price ($18/hour), ~$1.9B, even though obviously you can’t rent 220k inte",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "Nvidia reportedly wants the first $5 of every hour its Rubin chips get rented ou",
+   "url": "https://x.com/Owen_H9/status/2136865960900612262",
+   "why": "Nvidia reportedly wants the first $5 of every hour its Rubin chips get rented out overseas.\n\nBloomberg reported the pitch on Dec 17. Nvidia would keep owning the servers. The cloud provider would get whatever it charges between $5 and about $8, and they'd split anything above that.\n\nModal just signe",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "ComputeDesk has two prices for renting an Nvidia B200 for a year. One's $6.89 an",
+   "url": "https://x.com/Owen_H9/status/2136686568849199592",
+   "why": "ComputeDesk has two prices for renting an Nvidia B200 for a year. One's $6.89 an hour. The other's $4.17.\n\n• $6.89 is its public index, up 34% since late September\n• $4.17 is from a chart its CEO posted Friday, down from about $5.60 in late October\n\nThe index mixes completed deals with the list pric",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "SpaceX is on track to buy about $250B of Nvidia chips in 2027, the New York Time",
+   "url": "https://x.com/Owen_H9/status/2137218951323210167",
+   "why": "SpaceX is on track to buy about $250B of Nvidia chips in 2027, the New York Times reported Wednesday. Its filings don't show anything close to that yet.\n\n• Firm commitments due in 2027, as of Sept 30: $25.6B\n• GPU lease signed Dec 1: up to $51.3B\n\nThe $25.6B isn't all chips, either. It also covers o",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "A furniture seller near LA signed up for about $122.5M of GPU rent.\n\nIt's XMax, ",
+   "url": "https://x.com/Owen_H9/status/2136941372359967136",
+   "why": "A furniture seller near LA signed up for about $122.5M of GPU rent.\n\nIt's XMax, which used to be called Nova Lifestyle. The deal is for 512 Nvidia B300s in Korea over five years, or about $24.5M a year.\n\nIn Q3, it sold $1.9M of furniture and brought in $6.4M total. It had $10.6M in cash on Sept 30, ",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "Anthropic's GPU deal with SpaceX is worth up to $120.5B. Starting next month, ei",
+   "url": "https://x.com/Owen_H9/status/2137191017329869012",
+   "why": "Anthropic's GPU deal with SpaceX is worth up to $120.5B. Starting next month, either side can begin backing out.\n\nSome of it's locked in until January, the rest until March. After that, it only takes 90 days' written notice to cancel, per Anthropic's prospectus.\n\nThe full bill is about $3.1B a month",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "🚨 IF YOU INVEST IN MEMORY STOCKS, READ THIS: There’s a Major Flaw in Wedbush’s M",
+   "url": "https://x.com/logicrxt/status/2136614237866979544",
+   "why": "🚨 IF YOU INVEST IN MEMORY STOCKS, READ THIS: There’s a Major Flaw in Wedbush’s Memory “Red Flag.”\n\nWedbush’s memory “red flag” is half right. The problem: most of the companies in this basket don’t make memory chips.\n\nNovember M/M:\n\nNanya +1.8% (NT$47.3bn)\nPhison −4.2% (NT$30.2bn)\nADATA −8.1% (NT$15",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "memory price drop"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
+  {
+   "title": "Waiting for cheaper phones and PCs? Goldman Sachs says you may have to wait two ",
+   "url": "https://x.com/dzd7000/status/2137098894563815486",
+   "why": "Waiting for cheaper phones and PCs? Goldman Sachs says you may have to wait two more years.\n\nMemory chip prices are up roughly 300% this year. AI data centers are absorbing massive amounts of high-bandwidth memory (HBM), pushing Samsung, SK hynix, and Micron to prioritize it over conventional DRAM a",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "memory price drop"
+   ],
+   "ts": 1798423700,
+   "source": "x"
+  },
   {
    "title": "Gemini学生认证避雷：TG机器人代认证多为假成功、退款装死",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201350129",
