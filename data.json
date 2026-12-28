@@ -1,11 +1,66 @@
 {
  "status": {
-  "last_poll": 1798385837,
-  "checked": 118,
-  "checked_x": 44,
-  "last_x": 1798385815
+  "last_poll": 1798416414,
+  "checked": 120,
+  "checked_x": 10,
+  "last_x": 1798416414
  },
  "pushes": [
+  {
+   "title": "Serik (@sshayahmet): \"🔄 The Codex reset is live. Weekly limits are back at 100% ",
+   "url": "https://x.com/sshayahmet/status/2131602707496816817",
+   "why": "Serik (@sshayahmet): \"🔄 The Codex reset is live. Weekly limits are back at 100% 👀\" | teapawt # Serik @sshayahmet Dec 12 🔄 The Codex reset is live. Weekly limits are back at 100% 👀 Tibo @thsottiaux Dec 12 Happy GPT-6.3 Astra day. Reset landed. Dec 12, 2026 · 4:11 AM UTC ---",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Codex rate limit reset"
+   ],
+   "ts": 1798416414,
+   "source": "x"
+  },
+  {
+   "title": "Codex Update (@CodexUpdate): \"sources: Tibo, reset done: https://t.co/I34uoKNcGz",
+   "url": "https://x.com/CodexUpdate/status/2128397937747353706",
+   "why": "Codex Update (@CodexUpdate): \"sources: Tibo, reset done: https://t.co/I34uoKNcGz how resets work: https://t.co/kMcfzDLGDx\" | teapawt Codex Update @CodexUpdate Dec 3 second global reset in 2 days is done. Tibo's dot confirmed it at 07:47 UTC (11:47 PM PT, 1:17 PM IST). covered lim",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Codex rate limit reset"
+   ],
+   "ts": 1798416414,
+   "source": "x"
+  },
+  {
+   "title": "Codex Update (@CodexUpdate): \"back to back resets. we're so back. today's reset ",
+   "url": "https://x.com/CodexUpdate/status/2127989907536969810",
+   "why": "Codex Update (@CodexUpdate): \"back to back resets. we're so back. today's reset finally finished rolling out. another one lands tomorrow by end of day, no set time. so don't spend a banked reset now. a global reset doesn't use it up, and resets don't stack, so burning one right b",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Codex rate limit reset"
+   ],
+   "ts": 1798416414,
+   "source": "x"
+  },
+  {
+   "title": "gemini学生认证避雷",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201350129",
+   "why": "ID:30396189 昵称:淡粉红这个人是骗子，他做了一个网页，用的Tg的机器人，非常不稳定，经常出 bug。有问题问管理也是装死，退款也是装死。避雷避雷避雷！不要被骗了。",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798416414,
+   "source": "xiaoheihe"
+  },
+  {
+   "title": "OpenAI宣布两度重置ChatGPT额度，字节Seed团队一年流失近70人！",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201389260",
+   "why": "不占常规Codex额度；从首次使用起每7天重置，距结束不足7天则没有第二个免费小时。Mac版需macOS 26或更新。吴永辉将离职，字节Seed基础模型团队一年流失近70人澎湃新闻从多个信源确认，字节Seed基础研究负责人、前Google DeepMind",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798416414,
+   "source": "xiaoheihe"
+  },
   {
    "note": "门槛：仅邮箱验证，免绑卡，未见手机号/地区限制。坑：没 root、只能跑 1 个应用、自定义域名付费、每天 500 CPU 秒上限、每月约 10GB 流量（评论称用完停机）；条款禁止代理/隧道，别拿来跑节点。平台 2026 年 10 月中才上线，稳定性未验证，重要数据另备。截止：官网称无期限，变更至少提前 60 天邮件通知。",
    "source": "x",
