@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "E2B Hobby 免费 $100 沙箱额度：可跑 Codex/Agent，最高 8 vCPU/8GiB",
+   "url": "https://x.com/ZAMINALIT/status/2137521248565625108",
+   "why": "官方定价页已核实：Hobby 免费、一次性 $100 usage credit、10 并发沙箱、单会话最长 1 小时、最高 8 vCPUs/8 GiB RAM，按秒计费。适合给 Codex/自定义 Agent 当隔离执行沙箱。领取入口 https://e2b.dev/pricing ，GitHub/Google 注册。",
+   "note": "门槛：多数账号免绑卡；官方注明部分账号会被要求一次性 $5 绑卡验证防滥用，该 $5 转为用量额度且不可退，介意绑卡就停在这一步。评论区无翻车。",
+   "tags": [
+    "免费额度",
+    "云沙箱",
+    "Codex"
+   ],
+   "source": "x",
+   "ts": 1798478845
+  },
+  {
    "title": "0基础用DeepSeek画心型流水灯，免费打样教程",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201455724",
    "why": "DSH/Codex 可用的开源嘉立创 EDA 画板 Skill（github.com/Mouren-Lee/jlceda-board-design）：半离线模式+阶段门禁让 AI 自动画 NE555+CD4017 心型流水灯 PCB，含可直接复制的指令与避坑（豆包不按门禁、评分 D 级）。属 DSH 工具链 Skill 范例，也可画 STM32 核心板等入门小板。",
