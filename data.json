@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "Regolo.ai免费试用30天每天100万Token免绑卡；另Vercel AI Gateway每月$5免费层",
+   "url": "https://x.com/yuanhuizhe/status/2137360083738829132",
+   "why": "欧洲API平台Regolo称免绑卡试用30天、每天100万Token、Core模型可用（regolo.ai/pricing）；Vercel AI Gateway免费层每月$5但充值后取消该额度。另火山方舟新客5折资源包含DeepSeek V4.1 Flash，40元档为付费秒杀非免费。",
+   "note": "12月28日汇总帖，官方均未写截止日期，额度为原帖宣称未逐一实测；注册前核地区/绑卡门槛。同帖Speechmatics/Gladia/Cartesia为语音额度，与日常工具链关系不大未展开。",
+   "tags": [
+    "免费额度",
+    "API",
+    "DeepSeek"
+   ],
+   "source": "x",
+   "ts": 1798448221
+  },
+  {
    "title": "DeepSeek Harness 0.4.0-rc.1：会话全文搜索+按任务辅助模型（候选版，升级先备份）",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201397359",
    "why": "已核实 GitHub 官方 Release（12月27日北京时间凌晨发布）：侧边栏可全文搜会话标题、正文、思考与工具调用并接入模型搜索工具；标题/翻译/时间线/自动审查可按任务选辅助模型；工作区可挂多个本地目录。love 日常用 DSH，找旧会话和省辅助任务额度都用得上。官方入口：https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
