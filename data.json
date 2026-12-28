@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = ",
-   "url": "https://x.com/nicbstme/status/2136648764404433020",
-   "why": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = 105.6 million GPU-hours.\n\nAt SemiAnalysis’ estimated cost of owning the hardware ($2.31/GPU-hour), that’s ~$244M for a single run. At Oracle’s list price ($18/hour), ~$1.9B, even though obviously you can’t rent 220k inte",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "GPU deal price"
-   ],
-   "ts": 1798423700,
-   "source": "x"
-  },
-  {
    "title": "Nvidia reportedly wants the first $5 of every hour its Rubin chips get rented ou",
    "url": "https://x.com/Owen_H9/status/2136865960900612262",
    "why": "Nvidia reportedly wants the first $5 of every hour its Rubin chips get rented out overseas.\n\nBloomberg reported the pitch on Dec 17. Nvidia would keep owning the servers. The cloud provider would get whatever it charges between $5 and about $8, and they'd split anything above that.\n\nModal just signe",
@@ -192,6 +181,7 @@
   "https://x.com/hqmank/status/2070391410361295137",
   "https://x.com/kr0der/status/2030241183155314812",
   "https://x.com/mattyp/status/2109784144649838754",
+  "https://x.com/nicbstme/status/2136648764404433020",
   "https://x.com/poteto/status/2089369732554404153"
  ]
 }
