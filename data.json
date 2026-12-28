@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798449964,
+  "last_poll": 1798451761,
   "checked": 60,
   "checked_x": 0,
-  "last_x": 1798449964
+  "last_x": 1798451740
  },
  "pushes": [
+  {
+   "title": "dsh-connect-doubao：DSH 接入豆包电脑版额度，仓库开放贡献",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201432628",
+   "why": "DSH 插件，把豆包电脑版/工作模式的免费额度反代接入 DSH，评论称额度很高；作者刚开放 GitHub 仓库 Wahwayhale/dsh-connect-doubao 接受 Fork/PR，正征集 UI、功能与请求风控方面的完善。",
+   "note": "门槛/风险：需豆包电脑版账号；风控尚未解决，作者称不跳验证码但会被直接限制使用，评论亦有反代类工具掉登录的反馈；暂无 Mac 支持。属反代用法，有限流/封号风险，谨慎尝试。无截止时间。",
+   "tags": [
+    "DSH",
+    "插件",
+    "豆包",
+    "免费额度"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798451819
+  },
   {
    "title": "Antigravity Apps：远程模式一句话做网页应用并免费上线",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201412566",
