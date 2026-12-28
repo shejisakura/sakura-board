@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "实装7个反重力插件避坑：中文界面选agy-powertools，慎装中文插件",
+   "url": "https://x.com/CXiaoYiYi/article/2129906341166686543",
+   "why": "作者实装7个插件后的取舍：中文界面+额度监控选agy-powertools，美化选Obsidian Prism；评论确认编辑类插件不装桌面端几乎没法用。",
+   "note": "已核实原帖与评论（12月7日，热度低20赞）；帖中提醒此前有人用中文插件被风控，装前先看仓库活跃度。",
+   "tags": [
+    "Antigravity",
+    "插件",
+    "避坑"
+   ],
+   "source": "x",
+   "ts": 1798486083
+  },
+  {
    "title": "反重力必装10个开源插件清单（高热：1430赞/2893收藏）",
    "url": "https://x.com/GeekCatX/article/2129863209708351754",
    "why": "12月7日帖，翻了230+社区插件目录挑10个免费开源插件，逐个对反重力常见痛点；收藏数远超点赞，适合配反重力时照单筛装。",
@@ -32,17 +45,6 @@
    ],
    "source": "xiaoheihe",
    "ts": 1798485994
-  },
-  {
-   "title": "我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. — # 我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. ## 别照着",
-   "url": "https://x.com/CXiaoYiYi/article/2129906341166686543",
-   "why": "我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. — # 我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. ## 别照着网红清单无脑装，先避开两个暗坑 如果你真想要中文界面和额度监控，选 agy-powertools；如果是美化的话，选 Obsidian Prism。（注意：之前有部分人使用中文插件被风控） 图：agy-powertools 工作区界面（图源：WhiteBr1ck/agy-powertools 仓库官方演示）。 图：Obsidian Prism 暗色主题效果（图源：RMvdesi/obsidian-",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Antigravity plugin"
-   ],
-   "ts": 1798485716,
-   "source": "x"
   },
   {
    "title": "所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 — # 所有深度用 AI 编程的朋友，这篇 Codex 全景指",
