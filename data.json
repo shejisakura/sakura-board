@@ -2,21 +2,10 @@
  "status": {
   "last_poll": 1798487619,
   "checked": 60,
-  "checked_x": 30,
-  "last_x": 1798487619
+  "checked_x": 46,
+  "last_x": 1798487743
  },
  "pushes": [
-  {
-   "title": "You're renting your AI agent and your to-do list. Both have $0 open-source versi",
-   "url": "https://x.com/LycorisX666/status/2137434073870053404",
-   "why": "You're renting your AI agent and your to-do list. Both have $0 open-source versions you can run yourself.\n\n3 self-hosted tools worth a look:\n\n1. goose — 58.3k GitHub stars, Apache-2.0. Desktop app + CLI agent, 85+ model providers, or load a local model inside goose for $0 model cost. You only pay a ",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "AI agent open source tool"
-   ],
-   "ts": 1798487619,
-   "source": "x"
-  },
   {
    "title": "THIS IS AN ACTUAL GOLDMINE\n\nthis week's best open-source stack in 12 FREE repos\n",
    "url": "https://x.com/aitoolboxnews/status/2136909963653959873",
@@ -460,6 +449,7 @@
   "https://x.com/JohnSimthxe7f/status/2136409497585504675",
   "https://x.com/JulianGoldieSEO/article/2102114796372119633",
   "https://x.com/KeKeYa88/article/2098001860783411303",
+  "https://x.com/LycorisX666/status/2137434073870053404",
   "https://x.com/LycorisX666/status/2137555250777079861",
   "https://x.com/MagNornsX/status/2136779007102488707",
   "https://x.com/Mococ02/status/2130561147644579962",
