@@ -3,9 +3,22 @@
   "last_poll": 1798417683,
   "checked": 119,
   "checked_x": 20,
-  "last_x": 1798416505
+  "last_x": 1798417662
  },
  "pushes": [
+  {
+   "title": "Codex第三轮额度重置已完成，Skydive假期试用至1月3日",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201389260",
+   "why": "帖子汇总：OpenAI于12月26日、27日连续重置ChatGPT与Codex额度，第三轮原定最迟北京时间12月28日8时前完成，评论区已有用户反馈「已重置」，可查自己账号额度放开跑。另外Skydive假期试用持续到北京时间2027年1月3日凌晨2时，符合条件的ChatGPT Plus与Business标准席位自动开通，每周最多免费1小时且不占常规Codex额度。",
+   "note": "门槛：Skydive仅限欧洲经济区、英国、瑞士以外的Plus及Business标准席位，无需报名；从首次使用起每7天重置，距结束不足7天没有第二个免费小时，Mac版需macOS 26或更新。第三轮重置覆盖套餐帖中称待公布，以自己账号实际额度为准。",
+   "tags": [
+    "Codex",
+    "额度重置",
+    "Skydive"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798417782
+  },
   {
    "title": "重磅消息！Codex 可能迎来连续多天全员重置！",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201344672",
@@ -54,17 +67,6 @@
    "title": "gemini学生认证避雷",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201350129",
    "why": "ID:30396189 昵称:淡粉红这个人是骗子，他做了一个网页，用的Tg的机器人，非常不稳定，经常出 bug。有问题问管理也是装死，退款也是装死。避雷避雷避雷！不要被骗了。",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "ai_free"
-   ],
-   "ts": 1798416414,
-   "source": "xiaoheihe"
-  },
-  {
-   "title": "OpenAI宣布两度重置ChatGPT额度，字节Seed团队一年流失近70人！",
-   "url": "https://www.xiaoheihe.cn/app/bbs/link/201389260",
-   "why": "不占常规Codex额度；从首次使用起每7天重置，距结束不足7天则没有第二个免费小时。Mac版需macOS 26或更新。吴永辉将离职，字节Seed基础模型团队一年流失近70人澎湃新闻从多个信源确认，字节Seed基础研究负责人、前Google DeepMind",
    "note": "未核实，待园崎法子核实后更新",
    "tags": [
     "ai_free"
