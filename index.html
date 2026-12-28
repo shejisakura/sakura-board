@@ -25,6 +25,7 @@ background:linear-gradient(90deg,rgba(5,10,12,.9) 0%,rgba(5,10,12,.74) 55%,rgba(
 .nav{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;border:1px solid transparent;border-radius:12px;background:transparent;color:rgba(232,244,242,.78);font-size:15px;font-weight:600;cursor:pointer;text-align:left}
 .nav span{font-size:12px;color:rgba(232,244,242,.45)}
 .nav.on{background:rgba(57,197,187,.16);border-color:rgba(57,197,187,.4);color:#a7f3ea}
+.days{display:flex;flex-wrap:wrap;gap:6px}.day{padding:6px 10px;border:1px solid rgba(57,197,187,.25);border-radius:999px;background:transparent;color:rgba(232,244,242,.75);font-size:12.5px;cursor:pointer}.day.on{background:rgba(57,197,187,.2);color:#a7f3ea;border-color:rgba(57,197,187,.5)}
 .status{margin-top:auto;font-size:12px;line-height:1.7;color:rgba(232,244,242,.5)}
 .main{flex:1;overflow-y:auto;padding:26px 22px 40px;max-width:880px}
 .item{padding:16px 18px;margin-bottom:12px;border-radius:16px;background:rgba(10,20,22,.66);backdrop-filter:blur(14px);border:1px solid rgba(57,197,187,.16)}
@@ -53,13 +54,16 @@ background:linear-gradient(90deg,rgba(5,10,12,.9) 0%,rgba(5,10,12,.74) 55%,rgba(
   <aside class="side">
     <h1>💠 情报看板</h1>
     <nav id="nav"></nav>
+    <div class="days" id="days"></div>
     <p class="status" id="status"></p>
   </aside>
   <main class="main" id="list"></main>
 </div>
 <script>
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let channel='all',data=null;
+let channel='all',data=null,day=null;
+const dayKey=ts=>{const d=new Date((Number(ts)>1e12?Number(ts):Number(ts)*1000));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
+const todayKey=()=>dayKey(Date.now()/1000);
 function rel(ts){const sec=Number(ts)>1e12?Math.floor(ts/1000):Number(ts);if(!sec)return'';
 const d=Math.max(0,Math.floor(Date.now()/1000)-sec);
 if(d<60)return'刚刚';if(d<3600)return Math.floor(d/60)+' 分钟前';
@@ -74,16 +78,23 @@ counts.xiaoheihe=counts.all-counts.x;
 document.getElementById('nav').innerHTML=[['all','全部'],['x','𝕏 推特'],['xiaoheihe','🎮 小黑盒']]
 .map(([k,l])=>`<button class="nav ${channel===k?'on':''}" data-ch="${k}">${l}<span>${counts[k]}</span></button>`).join('');
 document.querySelectorAll('.nav').forEach(b=>b.onclick=()=>{channel=b.dataset.ch;render();});
+if(day===null)day=todayKey();
+const dayCounts={};all.forEach(i=>{const k=dayKey(i.ts);dayCounts[k]=(dayCounts[k]||0)+1;});
+const dayList=Object.keys(dayCounts).sort().reverse();
+document.getElementById('days').innerHTML=[['all','全部日期']].concat(dayList.map(k=>[k,k===todayKey()?'今天 '+k.slice(5):k.slice(5)]))
+.map(([k,l])=>`<button class="day ${day===k?'on':''}" data-day="${k}">${l}${k!=='all'?' '+dayCounts[k]:''}</button>`).join('');
+document.querySelectorAll('.day').forEach(b=>b.onclick=()=>{day=b.dataset.day;render();});
 const st=(data&&data.status)||{};
 document.getElementById('status').innerHTML=`每 30 分钟巡检<br>上轮小黑盒 ${st.checked??'-'} 篇 · X ${st.checked_x??'-'} 篇`;
-const list=channel==='all'?all:all.filter(i=>(i.source||'xiaoheihe')===channel);
+let list=channel==='all'?all:all.filter(i=>(i.source||'xiaoheihe')===channel);
+if(day&&day!=='all')list=list.filter(i=>dayKey(i.ts)===day);
 document.getElementById('list').innerHTML=list.map(it=>`
 <article class="item">
 <div class="tags"><span class="src ${it.source==='x'?'x':''}">${it.source==='x'?'𝕏':'小黑盒'}</span><span class="kind">${esc(it.kind)}</span><time>${esc(rel(it.ts))}</time></div>
 <a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
 ${it.why?`<p class="why">${esc(it.why)}</p>`:''}
 ${it.note?`<p class="note">${esc(it.note)}</p>`:''}
-</article>`).join('')||'<p class="empty">这个渠道暂时没有消息，有好东西第一时间出现在这里。</p>';
+</article>`).join('')||'<p class="empty">这一天暂时没有消息，点「全部日期」看以前的。</p>';
 }
 async function load(){
 try{
