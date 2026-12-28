@@ -109,7 +109,22 @@
    "source": "xiaoheihe"
   }
  ],
- "digests": [],
+ "digests": [
+  {
+   "title": "dsh-Go：手机端聚合 DSH/Codex/反重力/Gemini CLI 的开源客户端",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "why": "一个手机 App 聚合 DeepSeek Harness、Claude Code、Codex、Antigravity、Gemini CLI、OpenCode，可在 Android 本地跑 DSH 或 SSH 连电脑（电脑未装 DSH 也可），API key 填一次跨 agent 共用，插件/MCP 同处管理；适合离开电脑时续跑 coding agent。AGPL-3.0 免费开源。来源帖：https://x.com/ohyeahx1/status/2136662273410408578",
+   "note": "已核实原帖与评论（2026-12-26，热度低仅2赞，帖中星数宣称未独立核实）。非官方社区客户端：iOS 需自签、macOS 未公证，模型费用仍按各服务商计价；给 agent 手机控制权前先看其隐私说明。",
+   "tags": [
+    "DSH",
+    "Codex",
+    "Antigravity",
+    "方法工具"
+   ],
+   "source": "x",
+   "ts": 1798430241
+  }
+ ],
  "deleted": [
   "https://www.xiaoheihe.cn/app/bbs/link/201263013",
   "https://www.xiaoheihe.cn/app/bbs/link/201343588",
