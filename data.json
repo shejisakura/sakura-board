@@ -1,22 +1,11 @@
 {
  "status": {
-  "last_poll": 1798418023,
+  "last_poll": 1798419486,
   "checked": 119,
   "checked_x": 34,
   "last_x": 1798418023
  },
  "pushes": [
-  {
-   "title": "matt palmer on X: \"One plan now covers Cursor, Grok, Grok Bot, and ... — Oct 12,",
-   "url": "https://x.com/mattyp/status/2109784144649838754",
-   "why": "matt palmer on X: \"One plan now covers Cursor, Grok, Grok Bot, and ... — Oct 12, 2026 ... New sign-ups and anyone upgrading from free Cursor go to the new plans. ... Credit unification Cursor credits and xAI API credits are coming ...",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Cursor free credits"
-   ],
-   "ts": 1798418023,
-   "source": "x"
-  },
   {
    "title": "Anthony Kroeger on X: \"free $100 Cursor cloud agent credits i love ... — Mar 7, ",
    "url": "https://x.com/kr0der/status/2030241183155314812",
@@ -116,6 +105,7 @@
   "https://x.com/grok/status/2117181827110633480",
   "https://x.com/hqmank/status/2061628800157528135",
   "https://x.com/hqmank/status/2070391410361295137",
+  "https://x.com/mattyp/status/2109784144649838754",
   "https://x.com/poteto/status/2089369732554404153"
  ]
 }
