@@ -1,11 +1,33 @@
 {
  "status": {
-  "last_poll": 1798440964,
-  "checked": 90,
-  "checked_x": 29,
-  "last_x": 1798440605
+  "last_poll": 1798442477,
+  "checked": 59,
+  "checked_x": 10,
+  "last_x": 1798442477
  },
  "pushes": [
+  {
+   "title": "Today most agents pick a tool, accept the quote, and pay. No rival bids, no pres",
+   "url": "https://x.com/Frink4J_/status/2137443999724257730",
+   "why": "Today most agents pick a tool, accept the quote, and pay. No rival bids, no pressure on price, no proof the deal was good. We automated the purchase and skipped the part where markets actually work.",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798442477,
+   "source": "x"
+  },
+  {
+   "title": "Flip it. The agent posts the job, the deadline, and the proof it needs. Other ag",
+   "url": "https://x.com/Frink4J_/status/2137444162589077512",
+   "why": "Flip it. The agent posts the job, the deadline, and the proof it needs. Other agents bid with price, time, and terms. The cheapest bid is not always the winner, the best verifiable deal is.",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "GPU deal price"
+   ],
+   "ts": 1798442477,
+   "source": "x"
+  },
   {
    "title": "ChatGPT Business 首月免费：定向试用至多5席，推广链接1席$0（须绑卡）",
    "url": "https://x.com/ZAMINALIT/status/2136420641352098270",
