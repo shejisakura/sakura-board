@@ -1,11 +1,88 @@
 {
  "status": {
-  "last_poll": 1798484166,
-  "checked": 120,
-  "checked_x": 30,
-  "last_x": 1798484143
+  "last_poll": 1798485716,
+  "checked": 60,
+  "checked_x": 29,
+  "last_x": 1798485716
  },
  "pushes": [
+  {
+   "title": "我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. — # 我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. ## 别照着",
+   "url": "https://x.com/CXiaoYiYi/article/2129906341166686543",
+   "why": "我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. — # 我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. ## 别照着网红清单无脑装，先避开两个暗坑 如果你真想要中文界面和额度监控，选 agy-powertools；如果是美化的话，选 Obsidian Prism。（注意：之前有部分人使用中文插件被风控） 图：agy-powertools 工作区界面（图源：WhiteBr1ck/agy-powertools 仓库官方演示）。 图：Obsidian Prism 暗色主题效果（图源：RMvdesi/obsidian-",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Antigravity plugin"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
+  {
+   "title": "新手使用Google Antigravity 第一天，必装的 10 个开源插件 — # 新手使用Google Antigravity 第一天，必装的 10 个开",
+   "url": "https://x.com/GeekCatX/article/2129863209708351754",
+   "why": "新手使用Google Antigravity 第一天，必装的 10 个开源插件 — # 新手使用Google Antigravity 第一天，必装的 10 个开源插件 昨晚我把 Google Antigravity 的开源插件生态和 230+ 个经过安全审计的社区目录翻了个底朝天，才猛然意识到：过去几个月，我一直像个刚进城打卡的游客一样在裸奔用反重力。 49.2 万颗 GitHub Star。10 个开源项目。每一个都免费，每一个都在精准暴打你在评论区天天吐槽反重力的那个痛点。而我聊过的大多数人，装的数量刚好是零。 最扎心的地方在于：它们全开源、全免费，",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Antigravity plugin"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
+  {
+   "title": "所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 — # 所有深度用 AI 编程的朋友，这篇 Codex 全景指",
+   "url": "https://x.com/AYi_AInotes/article/2066865618104586525",
+   "why": "所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 — # 所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 ## 二、插件化 + MCP + Skills——这三层才是真正的分水岭 CLI 一行加一个。比如接 Context7（免费开发者文档 MCP），跑这个就行：codex mcp add context7 -- npx -y @upstash/context7-mcp。配置文件默认 ~/.codex/config.toml，想限定到某个项目用项目级的 .c",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Codex plugin skill"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
+  {
+   "title": "Codex 插件 / 技能怎么选：热门实测汇总 — # Codex 插件 / 技能怎么选：热门实测汇总 1. 第一次玩 Codex：先搞明白 /plugins ",
+   "url": "https://x.com/PardoCat0406/article/2078816201929863225",
+   "why": "Codex 插件 / 技能怎么选：热门实测汇总 — # Codex 插件 / 技能怎么选：热门实测汇总 1. 第一次玩 Codex：先搞明白 /plugins 怎么打开；然后装 Superpowers 或 grill-me（Matt 那一套）二选一就行。如果你不明白自己的需求，也可以先问问它。 2. 写前端 / 总被过期 API 坑：装 Context7，这个比再装五个所谓效率 skills有用。 3. 经常要上网查现状、爬文档页：装Firecrawl，但要 Key/额度，别第一天就装。 4. 做网页、对着 Figma 还原：去官方插件市场装 Build",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Codex plugin skill"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
+  {
+   "title": "Sac on X: \"https://t.co/iy2kkSo9Mn\" / X — # Codex终极武器—skill，让你的Codex从小学生到博士生 ## ",
+   "url": "https://x.com/Saccc_c/status/2059484972361056498",
+   "why": "Sac on X: \"https://t.co/iy2kkSo9Mn\" / X — # Codex终极武器—skill，让你的Codex从小学生到博士生 ## 一、内置skill安装使用与推荐 Skills 是可复用的任务指令，可以理解为 Codex 的「专项能力」。安装后，当 Codex 遇到对应任务时，就会按照 Skill 中的指引来处理。 Plugins 则可以理解为打包好的能力扩展包，里面通常会包含多个 Skill，也可能提供额外的工具能力或第三方服务连接。 换句话说，安装 skill 是给 Codex 增加某一个具体能力；安装 Plugin 则",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Codex plugin skill"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
+  {
+   "title": "Jessica on X: \"内存条价格暴涨超300%❗️硬盘价格水涨船高 央视财经实地调查显示，华强北部分主流存储产品相比去年已经大幅上涨： 32GB DDR",
+   "url": "https://x.com/AuroraFlare7687/status/2074305458740121897",
+   "why": "Jessica on X: \"内存条价格暴涨超300%❗️硬盘价格水涨船高 央视财经实地调查显示，华强北部分主流存储产品相比去年已经大幅上涨： 32GB DDR5内存：900元 → 3800元，涨幅322% 16GB DDR5内存…\" — # Jessica on X: \"内存条价格暴涨超300%❗️硬盘价格水涨船高 央视财经实地调查显示，华强北部分主流存储产品相比去年已经大幅上涨： 32GB DDR5内存：900元 → 3800元，涨幅322% 16GB DDR5内存…\" 内存条价格暴涨超300%❗️硬盘价格水涨船高 央视财经实地调查显示，华强北部分主",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "内存条 好价"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
+  {
+   "title": "1024 on X: \"持续数月走高的内存价格大幅下跌 持续数月走高的内存价格终于迎来回落。从3月下旬，国内市场的内存条价格出现大幅下跌。主流16GB DDR5",
+   "url": "https://x.com/yeahwu404/status/2038652740700889567",
+   "why": "1024 on X: \"持续数月走高的内存价格大幅下跌 持续数月走高的内存价格终于迎来回落。从3月下旬，国内市场的内存条价格出现大幅下跌。主流16GB DDR5内存条从2025年12月的1000元高位跌至700元左右；32GB套装更在一个月内缩水27%，从3000元跌到2200元。 3月30日，界面新闻查阅二手平台闲鱼，DDR4近7日的成交均价较前一周下跌80元，报360元。DDR5的成交均价较前一周下跌20元，报1090元。而在潮玩社区得物APP，界面新闻查阅发现，16G DDR5内存条价格在3月13至19日达到最高价，约1674元一条，目前已经回落至",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "内存条 好价"
+   ],
+   "ts": 1798485716,
+   "source": "x"
+  },
   {
    "title": "16家免费VPS合集已过滤：只剩Simafri免绑卡小机与腾讯云国际3个月值得看",
    "url": "https://x.com/lwssfxhj/status/2135969972006580520",
