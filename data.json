@@ -1,11 +1,22 @@
 {
  "status": {
-  "last_poll": 1798432083,
-  "checked": 118,
-  "checked_x": 58,
-  "last_x": 1798432061
+  "last_poll": 1798433099,
+  "checked": 60,
+  "checked_x": 30,
+  "last_x": 1798433099
  },
  "pushes": [
+  {
+   "title": "University of Rwanda on X: \"FREE GOOGLE GEMINI PRO FOR ALL ... — Nov 8, 2025 ...",
+   "url": "https://x.com/Uni_Rwanda/status/1987160150046609490",
+   "why": "University of Rwanda on X: \"FREE GOOGLE GEMINI PRO FOR ALL ... — Nov 8, 2025 ... FREE GOOGLE GEMINI PRO FOR ALL RWANDAN STUDENTS — SIGN UP NOW Great news for the University of Rwanda community. All university, tertiary ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Gemini free student"
+   ],
+   "ts": 1798433099,
+   "source": "x"
+  },
   {
    "title": "拼多多 24G DDR5 板载 + AMD 6600H 迷你主机约1750元，叠券约1700元",
    "url": "https://x.com/alexlizeros/status/2136992684661518689",
