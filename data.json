@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "AMD 中国站 Token Factory 免费 API：DeepSeek/Qwen/GLM/MiMo",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201497964",
+   "why": "已核实帖内方法：登录 developer.amd.com.cn 的 Radeon Cloud 控制台→Token Factory，复制 rc- 开头 Key 与接口地址，填入 Cherry Studio 等 OpenAI 兼容客户端；支持 Anthropic 接口可接 Claude Code。不用开 GPU 实例、不扣算力积分。",
+   "note": "门槛：需 AMD 开发者中国站账号；额度每日北京时间0点重置、有每分钟限流，官方限试用/开发、禁转卖。评论区反馈慢、常429、已开放数月，只适合小批量/备用，别当主力长期拉满。",
+   "tags": [
+    "DeepSeek",
+    "免费API",
+    "AMD"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798502254
+  },
+  {
    "title": "AMD中国站 Token Factory 免费大模型 API：每日重置，可接 Claude Code",
    "url": "https://x.com/skynet_tiantian/status/2137468124211646716",
    "why": "已核实官方文档：AMD Radeon Cloud 中国站 Token Factory 免费提供托管模型 API，不启动实例、不消耗 GPU 积分，复制 API Key 即可调用；兼容 OpenAI 接口与 Anthropic Messages API，可直接接 Claude Code 等客户端。原帖称模型含 DeepSeek V4.1 Flash 1214、Qwen4-35B-A3B、GLM-5.3-Flash、MiMo-V2.6-Flash（官方称模型阵容由平台不定期调整，以控制台列表为准）。入口 developer.amd.com.cn/radeon/tokenfactory，教程 amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/",
