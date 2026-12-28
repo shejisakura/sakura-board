@@ -3,9 +3,23 @@
   "last_poll": 1798493165,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798491356
+  "last_x": 1798493141
  },
  "pushes": [
+  {
+   "title": "反重力 Remote Agents 已开放免费个人号：云端跑 Agent，免费档周刷新额度",
+   "url": "https://x.com/lis1091fu/status/2136097190103728153",
+   "why": "已核实：Google AI Developers Forum 12月24日官方更新帖确认，Antigravity App 2.43 起 Remote Agents 开放全部个人 Google 账号计划（Free、AI Plus、Pro 试用、Pro、Ultra），此前仅付费 Pro/Ultra。Agent 在 Google 云端隔离环境跑，电脑关机也能继续；网页版 antigravity.google.com 登录即可用，桌面端需 2.28.3+ 并把 runtime 从 This Computer 切到 Remote。",
+   "note": "门槛：免费/Plus 额度每周刷新（非 Pro 的5小时），模型与额度受限，一次长任务可能吃掉整周；云端定时 Automations 仍限 Pro/Ultra，Gemini Enterprise 不支持。原帖提醒默认权限预设为 Always proceed (Turbo)，首次运行前先检查。无截止日期，属常驻功能开放。",
+   "tags": [
+    "反重力",
+    "Antigravity",
+    "免费额度",
+    "Remote Agents"
+   ],
+   "source": "x",
+   "ts": 1798493280
+  },
   {
    "title": "Raj on X: \"GET FREE CLAUDE AI CREDITS WORTH UP TO $1,550 🫨 Here's how you can ap",
    "url": "https://x.com/rajlol01/status/2109725610838995090",
@@ -54,17 +68,6 @@
    "title": "Google Antigravity on X: \"(2/3) For users on the free plan, we’ve shifted to a l",
    "url": "https://x.com/antigravity/status/1996754862953103483",
    "why": "Google Antigravity on X: \"(2/3) For users on the free plan, we’ve shifted to a larger, weekly based rate limit to minimize hit…\" — # Google Antigravity on X: \"(2/3) For users on the free plan, we’ve shifted to a larger, weekly based rate limit to minimize hit…\" (2/3) For users on",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Antigravity free quota"
-   ],
-   "ts": 1798491356,
-   "source": "x"
-  },
-  {
-   "title": "lei'zi on X: \"🚨 Google just made cloud coding agents FREE, and most people misse",
-   "url": "https://x.com/lis1091fu/status/2136097190103728153",
-   "why": "lei'zi on X: \"🚨 Google just made cloud coding agents FREE, and most people missed it 😱 Antigravity v2.43.0 (Decemb…\" — # lei'zi on X: \"🚨 Google just made cloud coding agents FREE, and most people missed it 😱 Antigravity v2.43.0 (Decemb…\" 📌 My check of the fine print: Free and Plu",
    "note": "未核实，待园崎法子核实后更新",
    "tags": [
     "Antigravity free quota"
