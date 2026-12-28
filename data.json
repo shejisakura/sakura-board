@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798448094,
+  "last_poll": 1798448162,
   "checked": 60,
-  "checked_x": 0,
-  "last_x": 1798448094
+  "checked_x": 22,
+  "last_x": 1798448140
  },
  "pushes": [
+  {
+   "title": "ChatGPT Plus 30天免费试用入口（须绑卡，Business首月$0看板已有）",
+   "url": "https://x.com/Jesszzz69/status/2137450207881343387",
+   "why": "Plus免费试用30天带Codex，官方域名入口 chatgpt.com/explore/plus?promo_campaign=plus-1-month-free；同帖Business推广码与看板已有条目相同，不重复。",
+   "note": "12月28日帖，评论区暂无成功回报，有人提醒虚拟卡/烂节点绑卡易被拒。须绑卡：结账页今日应付为$0再订阅，显示原价别付；看清取消即失效条款，不续费提前24小时取消并删卡。资格以账号结账页为准，未实测。",
+   "tags": [
+    "Codex",
+    "ChatGPT Plus",
+    "免费试用",
+    "绑卡"
+   ],
+   "source": "x",
+   "ts": 1798448215
+  },
   {
    "title": "ChatGPT Business 首月免费：定向试用至多5席，推广链接1席$0（须绑卡）",
    "url": "https://x.com/ZAMINALIT/status/2136420641352098270",
