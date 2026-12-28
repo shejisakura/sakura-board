@@ -1,11 +1,26 @@
 {
  "status": {
-  "last_poll": 1798468779,
+  "last_poll": 1798469762,
   "checked": 60,
-  "checked_x": 0,
-  "last_x": 1798468779
+  "checked_x": 10,
+  "last_x": 1798469740
  },
  "pushes": [
+  {
+   "title": "0基础用DeepSeek画心型流水灯，免费打样教程",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201455724",
+   "why": "DSH/Codex 可用的开源嘉立创 EDA 画板 Skill（github.com/Mouren-Lee/jlceda-board-design）：半离线模式+阶段门禁让 AI 自动画 NE555+CD4017 心型流水灯 PCB，含可直接复制的指令与避坑（豆包不按门禁、评分 D 级）。属 DSH 工具链 Skill 范例，也可画 STM32 核心板等入门小板。",
+   "note": "门槛：需自备 DeepSeek API Key（帖内建议手机号登录充值）；免费打样需嘉立创实名认证领 OSP 券，常规限 EDA 设计、1~2层、10cm×10cm内、5片，额度以当月活动页为准，无明确截止。评论区有人实测接入，作者已回复排查，无翻车。",
+   "tags": [
+    "DeepSeek",
+    "DSH",
+    "Skill",
+    "嘉立创",
+    "免费打样"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798469814
+  },
   {
    "title": "dsh-connect-doubao：DSH 接入豆包电脑版额度，仓库开放贡献",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201432628",
