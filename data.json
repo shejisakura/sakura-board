@@ -243,6 +243,18 @@
  ],
  "digests": [
   {
+   "title": "家宽 IP 教程第三篇：分流规则怎么配，让指定应用走指定节点",
+   "url": "https://x.com/suversal/article/2113178624291668238",
+   "why": "小火箭、QX、Clash 一次讲清按应用分流；手上有家宽/落地节点想只给指定应用用时可直接套，含 Clash Verge 脚本链式前情。",
+   "tags": [
+    "家宽",
+    "Clash",
+    "分流"
+   ],
+   "source": "x",
+   "ts": 1798464118
+  },
+  {
    "title": "DeepSeek Harness 如何用出 Claude Code 效果：全局规则、Skill 与 MCP 迁移",
    "url": "https://x.com/leaf_sanren/article/2121962744236929101",
    "why": "把 Claude Code 里配好的全局规则、100+ skill、MCP 搬到 DSH 的实测路线；正对 DSH 出厂毛坯、靠插件补齐的痛点。",
