@@ -1,11 +1,22 @@
 {
  "status": {
-  "last_poll": 1798416414,
-  "checked": 120,
-  "checked_x": 10,
-  "last_x": 1798416414
+  "last_poll": 1798416505,
+  "checked": 119,
+  "checked_x": 20,
+  "last_x": 1798416505
  },
  "pushes": [
+  {
+   "title": "重磅消息！Codex 可能迎来连续多天全员重置！",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201344672",
+   "why": "Codex 可能迎来连续多天全员重置！ 27 号早上已完成第二轮重置。有用户建议 Tibo 发放重置卡，没想到 Tibo 直接回复：要不我连续几天，每天都重置一次？当有人质疑他在开玩笑时，Tibo 霸气回应：等着瞧！tibo 暗示这几天可能还会重置，看来这",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798416505,
+   "source": "xiaoheihe"
+  },
   {
    "title": "Serik (@sshayahmet): \"🔄 The Codex reset is live. Weekly limits are back at 100% ",
    "url": "https://x.com/sshayahmet/status/2131602707496816817",
