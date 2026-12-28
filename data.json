@@ -1,11 +1,44 @@
 {
  "status": {
-  "last_poll": 1798419486,
-  "checked": 119,
-  "checked_x": 34,
-  "last_x": 1798419461
+  "last_poll": 1798419909,
+  "checked": 120,
+  "checked_x": 20,
+  "last_x": 1798419909
  },
  "pushes": [
+  {
+   "title": "Student Offers (@StudentOffersHQ): \"Up to $1,010 in free AI credits from AgentRu",
+   "url": "https://x.com/StudentOffersHQ/status/2128249693826351217",
+   "why": "Student Offers (@StudentOffersHQ): \"Up to $1,010 in free AI credits from AgentRun. @agentrunai is an open-source platform for running AI agents (Claude Code, Codex, OpenCode) on the model and compute you pick. Partners are funding the credits for the launch: • $500 OpenAI (GPT mo",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "cloud credits free"
+   ],
+   "ts": 1798419909,
+   "source": "x"
+  },
+  {
+   "title": "openai我恨你[cube_哭泣]到手的优惠领不了",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201343588",
+   "why": "猜猜哪家ai既不能用万事达支付，又不能套Google play在pc端网页直充呢？气死我了[cube_生气][cube_生气][cube_生气]",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798419909,
+   "source": "xiaoheihe"
+  },
+  {
+   "title": "GPT 充值",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201372624",
+   "why": "小黑盒的朋友加网站客服QQ或者微信可以领取五元优惠券（备注：小黑盒）有任何有关 ai 的问题欢迎评论",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798419909,
+   "source": "xiaoheihe"
+  },
   {
    "title": "Gemini学生认证避雷：TG机器人代认证多为假成功、退款装死",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201350129",
