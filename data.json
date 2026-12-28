@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "反重力必装10个开源插件清单（高热：1430赞/2893收藏）",
+   "url": "https://x.com/GeekCatX/article/2129863209708351754",
+   "why": "12月7日帖，翻了230+社区插件目录挑10个免费开源插件，逐个对反重力常见痛点；收藏数远超点赞，适合配反重力时照单筛装。",
+   "note": "已核实原帖热度；帖中「49.2万Star/安全审计」为作者宣称未独立核实，装前逐个看仓库与权限，中文界面类插件有被风控先例（见下一条）。",
+   "tags": [
+    "Antigravity",
+    "插件",
+    "方法"
+   ],
+   "source": "x",
+   "ts": 1798486075
+  },
+  {
    "title": "ChatGPT装Adobe插件送250额度，附领取方法",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201493670",
    "why": "美区 Plus/Pro 个人号在插件目录接受 Adobe 邀约，7天内用它完成一次任务（如 @adobe 改图比例）送250点额度（约10美元），ChatGPT 与 Codex 都能用。顺序关键：先点横幅接受邀约再安装连接 Adobe，已装过/已连接再接邀约无资格；新注册 Adobe 号也可。",
@@ -24,17 +37,6 @@
    "title": "我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. — # 我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. ## 别照着",
    "url": "https://x.com/CXiaoYiYi/article/2129906341166686543",
    "why": "我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. — # 我实装了这 7 个 Antigravity 插件，顺手避开两个大坑. ## 别照着网红清单无脑装，先避开两个暗坑 如果你真想要中文界面和额度监控，选 agy-powertools；如果是美化的话，选 Obsidian Prism。（注意：之前有部分人使用中文插件被风控） 图：agy-powertools 工作区界面（图源：WhiteBr1ck/agy-powertools 仓库官方演示）。 图：Obsidian Prism 暗色主题效果（图源：RMvdesi/obsidian-",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Antigravity plugin"
-   ],
-   "ts": 1798485716,
-   "source": "x"
-  },
-  {
-   "title": "新手使用Google Antigravity 第一天，必装的 10 个开源插件 — # 新手使用Google Antigravity 第一天，必装的 10 个开",
-   "url": "https://x.com/GeekCatX/article/2129863209708351754",
-   "why": "新手使用Google Antigravity 第一天，必装的 10 个开源插件 — # 新手使用Google Antigravity 第一天，必装的 10 个开源插件 昨晚我把 Google Antigravity 的开源插件生态和 230+ 个经过安全审计的社区目录翻了个底朝天，才猛然意识到：过去几个月，我一直像个刚进城打卡的游客一样在裸奔用反重力。 49.2 万颗 GitHub Star。10 个开源项目。每一个都免费，每一个都在精准暴打你在评论区天天吐槽反重力的那个痛点。而我聊过的大多数人，装的数量刚好是零。 最扎心的地方在于：它们全开源、全免费，",
    "note": "未核实，待园崎法子核实后更新",
    "tags": [
     "Antigravity plugin"
