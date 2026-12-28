@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "DeepSeek Harness 0.4.0-rc.1：会话全文搜索+按任务辅助模型（候选版，升级先备份）",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201397359",
+   "why": "已核实 GitHub 官方 Release（12月27日北京时间凌晨发布）：侧边栏可全文搜会话标题、正文、思考与工具调用并接入模型搜索工具；标题/翻译/时间线/自动审查可按任务选辅助模型；工作区可挂多个本地目录。love 日常用 DSH，找旧会话和省辅助任务额度都用得上。官方入口：https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+   "note": "门槛：无，免费开源。注意这是 0.4.0 首个候选版（prerelease，非正式版），含插件/API 破坏性迁移，升级前先备份配置并按升级指南适配；无截止时间。",
+   "tags": [
+    "DeepSeek Harness",
+    "DSH",
+    "工具更新"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798448218
+  },
+  {
    "title": "ChatGPT Plus 30天免费试用入口（须绑卡，Business首月$0看板已有）",
    "url": "https://x.com/Jesszzz69/status/2137450207881343387",
    "why": "Plus免费试用30天带Codex，官方域名入口 chatgpt.com/explore/plus?promo_campaign=plus-1-month-free；同帖Business推广码与看板已有条目相同，不重复。",
