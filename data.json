@@ -243,6 +243,18 @@
  ],
  "digests": [
   {
+   "title": "DeepSeek Harness 如何用出 Claude Code 效果：全局规则、Skill 与 MCP 迁移",
+   "url": "https://x.com/leaf_sanren/article/2121962744236929101",
+   "why": "把 Claude Code 里配好的全局规则、100+ skill、MCP 搬到 DSH 的实测路线；正对 DSH 出厂毛坯、靠插件补齐的痛点。",
+   "tags": [
+    "DSH",
+    "MCP",
+    "Skill"
+   ],
+   "source": "x",
+   "ts": 1798464110
+  },
+  {
    "title": "Codex App 插件与 Skills 完整指南：Plugin 是能力包，Skill 是操作手册",
    "url": "https://x.com/ffg95477791/article/2071413225594257606",
    "why": "按角色选装插件/Skill，并讲清两者分工；适合给 Codex 配 Gmail、Figma、Chrome 等能力前先看分层，避免乱装。",
