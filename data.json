@@ -1,11 +1,23 @@
 {
  "status": {
-  "last_poll": 1798493165,
+  "last_poll": 1798500362,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798493141
+  "last_x": 1798500340
  },
  "pushes": [
+  {
+   "title": "Codex第四波重置，今早8点前额度再刷新",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201503003",
+   "why": "Tibo宣布北京时间今早8点前Codex再重置一轮使用额度，圣诞以来第四波；日常用Codex的话今天额度相当于又满了，可放心跑重活。帖内附Tibo原帖截图。",
+   "note": "无需领取操作，已有Codex订阅自动生效；重置时点为2026-12-29 08:00前。原帖评论区有作者卖Plus/Pro账号的广告，忽略即可。",
+   "tags": [
+    "Codex",
+    "额度重置"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798500403
+  },
   {
    "title": "反重力 Remote Agents 已开放免费个人号：云端跑 Agent，免费档周刷新额度",
    "url": "https://x.com/lis1091fu/status/2136097190103728153",
