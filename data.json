@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "lauren (@poteto): \"I might get in trouble for this, but if you’re thinking about",
-   "url": "https://x.com/poteto/status/2089369732554404153",
-   "why": "lauren (@poteto): \"I might get in trouble for this, but if you’re thinking about switching to Cursor + @bot, DM me your email and a screenshot of canceling your other sub(s) and I’ll send you a free month of Ultra 👀\" | teapawt # lauren @poteto Aug 17 I might get in trouble for th",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Cursor free credits"
-   ],
-   "ts": 1798418023,
-   "source": "x"
-  },
-  {
    "title": "Kai on X: \"Cursor student discount update — Jun 26, 2026 ... ... credits and dis",
    "url": "https://x.com/hqmank/status/2070391410361295137",
    "why": "Kai on X: \"Cursor student discount update — Jun 26, 2026 ... ... credits and discounts will come through campus and online events this fall ... free year of Cursor Pro. You'll need to verify with the same valid ...",
@@ -176,5 +165,7 @@
   }
  ],
  "digests": [],
- "deleted": []
+ "deleted": [
+  "https://x.com/poteto/status/2089369732554404153"
+ ]
 }
