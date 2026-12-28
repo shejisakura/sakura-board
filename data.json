@@ -20,20 +20,6 @@
    "ts": 1798502254
   },
   {
-   "title": "AMD中国站 Token Factory 免费大模型 API：每日重置，可接 Claude Code",
-   "url": "https://x.com/skynet_tiantian/status/2137468124211646716",
-   "why": "已核实官方文档：AMD Radeon Cloud 中国站 Token Factory 免费提供托管模型 API，不启动实例、不消耗 GPU 积分，复制 API Key 即可调用；兼容 OpenAI 接口与 Anthropic Messages API，可直接接 Claude Code 等客户端。原帖称模型含 DeepSeek V4.1 Flash 1214、Qwen4-35B-A3B、GLM-5.3-Flash、MiMo-V2.6-Flash（官方称模型阵容由平台不定期调整，以控制台列表为准）。入口 developer.amd.com.cn/radeon/tokenfactory，教程 amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/",
-   "note": "门槛与限制：仅中国站提供（大陆正好可用）；需注册/登录 AMD 中国站控制台领 Key，是否需手机号未实际注册核实。免费但有每日 pts 用量上限，北京时间0点重置；每分钟请求数与并发按账号+Key 限流，超限返回429，评论区实测口径不一（有人称账号约20次/分钟），多开 Key 不能叠额度。官方定位免费试用/开发服务、非生产环境、禁止转售，无明确截止日期。",
-   "tags": [
-    "免费API",
-    "DeepSeek",
-    "Claude Code",
-    "AMD"
-   ],
-   "source": "x",
-   "ts": 1798502250
-  },
-  {
    "title": "Antigravity 年末第二次全员重置 Gemini 额度",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201499382",
    "why": "已核实：Varun Mohan 宣布再次为所有 Antigravity 用户重置 Gemini 配额、每周刷新时间不变，圣诞后第二次。评论区多人实测 5 小时与周额度均重置、甚至显示 101%。你日常用反重力，现在可直接开用 Neon/Helium，不用等周刷新。",
@@ -559,6 +545,7 @@
   "https://x.com/rajlol01/status/2109725610838995090",
   "https://x.com/rodydavis/status/2127652252022456725",
   "https://x.com/rubenhassid/article/2043177416164815308",
+  "https://x.com/skynet_tiantian/status/2137468124211646716",
   "https://x.com/testingcatalog/status/2135774626831884384",
   "https://x.com/thegreatest_sv/article/2080634616860320073",
   "https://x.com/yeahwu404/status/2038652740700889567"
