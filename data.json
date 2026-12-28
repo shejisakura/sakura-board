@@ -3,20 +3,9 @@
   "last_poll": 1798439162,
   "checked": 120,
   "checked_x": 29,
-  "last_x": 1798438721
+  "last_x": 1798439140
  },
  "pushes": [
-  {
-   "title": "Feeding raw HTML to an AI agent wastes tokens on menus, scripts and boilerplate.",
-   "url": "https://x.com/jojeangsaing/status/2136620037503082884",
-   "why": "Feeding raw HTML to an AI agent wastes tokens on menus, scripts and boilerplate. Crawl4AI turns pages into clean Markdown instead, and it has 89,000+ GitHub stars.\n\nThe hosted cloud gives you a free API key with 1,000 credits every month and no credit card, covering scraping, structured JSON extract",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "free server credits"
-   ],
-   "ts": 1798438721,
-   "source": "x"
-  },
   {
    "title": "Stop paying for AI APIs and hosting before you even ship.\n\nHere are 6 zero-credi",
    "url": "https://x.com/nebulucia/status/2137194291516538956",
@@ -256,6 +245,7 @@
   "https://x.com/half_of_snow/article/2133902740153831739",
   "https://x.com/hqmank/status/2061628800157528135",
   "https://x.com/hqmank/status/2070391410361295137",
+  "https://x.com/jojeangsaing/status/2136620037503082884",
   "https://x.com/kr0der/status/2030241183155314812",
   "https://x.com/logicrxt/status/2136614237866979544",
   "https://x.com/mattyp/status/2109784144649838754",
