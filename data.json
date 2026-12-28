@@ -1,11 +1,99 @@
 {
  "status": {
-  "last_poll": 1798426685,
-  "checked": 120,
-  "checked_x": 39,
-  "last_x": 1798426661
+  "last_poll": 1798427482,
+  "checked": 60,
+  "checked_x": 46,
+  "last_x": 1798427482
  },
  "pushes": [
+  {
+   "title": "CloudCone黑五预\u0000热优惠：优惠码PREBF26立减$2，美国洛杉矶 ... - X — Nov 17, 2026 ... CloudCone正式推出20",
+   "url": "https://x.com/gwvpsceping/article/2122718595671294029",
+   "why": "CloudCone黑五预\u0000热优惠：优惠码PREBF26立减$2，美国洛杉矶 ... - X — Nov 17, 2026 ... CloudCone正式推出2026年黑五预热 优惠 （Pre-Black Friday），本次活动提供专属 优惠 码PREBF26，所有符合条件的活动 VPS 在原价基础上再减$2。",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "VPS 优惠"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "HHost香港VPS促\u0000\u0000销：新界国际线路5折优惠，2核4G年付低至$25 - X — Aug 10, 2026 ... HHost近期推出香港新界国际线路 V",
+   "url": "https://x.com/gwvpsceping/article/2086808953124765875",
+   "why": "HHost香港VPS促\u0000\u0000销：新界国际线路5折优惠，2核4G年付低至$25 - X — Aug 10, 2026 ... HHost近期推出香港新界国际线路 VPS 限时促销活动，目前支持月付7折、年付5折 优惠 ，并且 优惠 码为循环 优惠 ，对于长期持有用户来说价格较为友好。",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "VPS 优惠"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "VMISS VPS优惠码更新：24加元/年起，香港/日本/韩国/美国多机房可选 — Dec 8, 2026 ... vmiss 优惠 促销活动 · vmiss香",
+   "url": "https://x.com/gwvpsceping/article/2130283953248670037",
+   "why": "VMISS VPS优惠码更新：24加元/年起，香港/日本/韩国/美国多机房可选 — Dec 8, 2026 ... vmiss 优惠 促销活动 · vmiss香港国际线路 VPS （NTT+CMI）， 电信绕美国，联通走NTT绕日本，移动走CMI，全部KVM虚拟化，1个IPv4，价格为8折 优惠 后的价格： ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "VPS 优惠"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "🚨 圣诞 VPS 优惠最后一波！最低14.24美元一年！\n\n给还没上车的兄弟整理一下目前仍在进行的活动，所有截止日期均优先采用北京时间。\n\n① CloudCon",
+   "url": "https://x.com/shenghouxuyao/status/2136667679130001697",
+   "why": "🚨 圣诞 VPS 优惠最后一波！最低14.24美元一年！\n\n给还没上车的兄弟整理一下目前仍在进行的活动，所有截止日期均优先采用北京时间。\n\n① CloudCone｜$14.24/年起\n库存监控显示12款有货，续费同价。\n截止：售完即止。\nhttps://cloudcone.com/\n\n② 云悠 YUNYOO｜99.99元/年起\n香港、日本、美西等机房，每天16点补货。\n截止：12月29日23:59。\nhttps://yunyoo.cc/\n\n③ RFCHOST｜循环8折\n库存监控显示26款有货。\n优惠码：RFC_HAPPY_80\n截止：2027年1月3日。\nhttps://rfchost.com",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "VPS 优惠"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "国外VPS测评on X: \"VPS.CAT云服务器优惠:香港直连/ISP,日本ISP ... — 17 hours ago ... VPS .CAT云服务器 优",
+   "url": "https://x.com/gwvpsceping/status/2137124614799258088",
+   "why": "国外VPS测评on X: \"VPS.CAT云服务器优惠:香港直连/ISP,日本ISP ... — 17 hours ago ... VPS .CAT云服务器 优惠 :香港直连/ISP,日本ISP,美国双ISP,德国9929,33款套餐专属码年付6折.",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "VPS 优惠"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "谷歌云永久免费服务器，从注册到跑起来的完整攻略（2026 最新版） — Dec 18, 2026 ... 解法：创建时把Network Service Tier",
+   "url": "https://x.com/half_of_snow/article/2133902740153831739",
+   "why": "谷歌云永久免费服务器，从注册到跑起来的完整攻略（2026 最新版） — Dec 18, 2026 ... 解法：创建时把Network Service Tier 手动改成Standard（走普通公网路由）。 · Standard Tier 每月前200 GiB 出站流量 免费 。 · 入站流量（往 服务器 上传） ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "免费服务器"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "免费服务器4G内存，免绑卡长期用\n\nAltare的Always Free档：1台服务器，4G内存、15G硬盘，邮箱注册就行\n\n领法三步：\n1. 打开下面注册页，",
+   "url": "https://x.com/milesfroqx/status/2136818563021508885",
+   "why": "免费服务器4G内存，免绑卡长期用\n\nAltare的Always Free档：1台服务器，4G内存、15G硬盘，邮箱注册就行\n\n领法三步：\n1. 打开下面注册页，邮箱填好收验证码\n2. 登录控制台创建免费服务器，选地区\n3. 开好后把SSH信息存档\n\n提醒一句：创建前可能要手机设备验证，30天不活跃会暂停，记得偶尔登一下\n\n注册：https://console.altare.gg/register",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "免费服务器"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
+  {
+   "title": "Altare 免费服务器注册教程：连试7 次才开出来的一台4GB 免费机 - X — 2 days ago ... Altare 的Always Free 套餐",
+   "url": "https://x.com/MagNornsX/status/2136779007102488707",
+   "why": "Altare 免费服务器注册教程：连试7 次才开出来的一台4GB 免费机 - X — 2 days ago ... Altare 的Always Free 套餐给的是一个Linux 沙盒（Sandbox）：能SSH 进去当root 用，装软件、跑脚本、挂服务都行。但它没有独立内核和systemd，里面再套 ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "免费服务器"
+   ],
+   "ts": 1798427482,
+   "source": "x"
+  },
   {
    "title": "Gemini学生优惠：去年认证过的老号今年或可免重认证直领一年Pro",
    "url": "https://x.com/jackluos3lpo/status/2130130703321047518",
