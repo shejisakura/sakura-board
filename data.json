@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "SpaceX is on track to buy about $250B of Nvidia chips in 2027, the New York Time",
-   "url": "https://x.com/Owen_H9/status/2137218951323210167",
-   "why": "SpaceX is on track to buy about $250B of Nvidia chips in 2027, the New York Times reported Wednesday. Its filings don't show anything close to that yet.\n\n• Firm commitments due in 2027, as of Sept 30: $25.6B\n• GPU lease signed Dec 1: up to $51.3B\n\nThe $25.6B isn't all chips, either. It also covers o",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "GPU deal price"
-   ],
-   "ts": 1798423700,
-   "source": "x"
-  },
-  {
    "title": "A furniture seller near LA signed up for about $122.5M of GPU rent.\n\nIt's XMax, ",
    "url": "https://x.com/Owen_H9/status/2136941372359967136",
    "why": "A furniture seller near LA signed up for about $122.5M of GPU rent.\n\nIt's XMax, which used to be called Nova Lifestyle. The deal is for 512 Nvidia B300s in Korea over five years, or about $24.5M a year.\n\nIn Q3, it sold $1.9M of furniture and brought in $6.4M total. It had $10.6M in cash on Sept 30, ",
@@ -151,6 +140,7 @@
   "https://www.xiaoheihe.cn/app/bbs/link/201395888",
   "https://x.com/Owen_H9/status/2136686568849199592",
   "https://x.com/Owen_H9/status/2136865960900612262",
+  "https://x.com/Owen_H9/status/2137218951323210167",
   "https://x.com/RoundtableSpace/status/2089219420019441906",
   "https://x.com/StudentOffersHQ/status/2128249693826351217",
   "https://x.com/bencongyyds/status/2131696814638112852",
