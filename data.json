@@ -18,17 +18,6 @@
    "source": "x"
   },
   {
-   "title": "免费服务器4G内存，免绑卡长期用\n\nAltare的Always Free档：1台服务器，4G内存、15G硬盘，邮箱注册就行\n\n领法三步：\n1. 打开下面注册页，",
-   "url": "https://x.com/milesfroqx/status/2136818563021508885",
-   "why": "免费服务器4G内存，免绑卡长期用\n\nAltare的Always Free档：1台服务器，4G内存、15G硬盘，邮箱注册就行\n\n领法三步：\n1. 打开下面注册页，邮箱填好收验证码\n2. 登录控制台创建免费服务器，选地区\n3. 开好后把SSH信息存档\n\n提醒一句：创建前可能要手机设备验证，30天不活跃会暂停，记得偶尔登一下\n\n注册：https://console.altare.gg/register",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "免费服务器"
-   ],
-   "ts": 1798427482,
-   "source": "x"
-  },
-  {
    "title": "Altare 免费服务器注册教程：连试7 次才开出来的一台4GB 免费机 - X — 2 days ago ... Altare 的Always Free 套餐",
    "url": "https://x.com/MagNornsX/status/2136779007102488707",
    "why": "Altare 免费服务器注册教程：连试7 次才开出来的一台4GB 免费机 - X — 2 days ago ... Altare 的Always Free 套餐给的是一个Linux 沙盒（Sandbox）：能SSH 进去当root 用，装软件、跑脚本、挂服务都行。但它没有独立内核和systemd，里面再套 ...",
@@ -159,15 +148,16 @@
   "https://x.com/gwvpsceping/article/2122718595671294029",
   "https://x.com/gwvpsceping/article/2130283953248670037",
   "https://x.com/gwvpsceping/status/2137124614799258088",
+  "https://x.com/half_of_snow/article/2133902740153831739",
   "https://x.com/hqmank/status/2061628800157528135",
   "https://x.com/hqmank/status/2070391410361295137",
   "https://x.com/kr0der/status/2030241183155314812",
   "https://x.com/logicrxt/status/2136614237866979544",
   "https://x.com/mattyp/status/2109784144649838754",
+  "https://x.com/milesfroqx/status/2136818563021508885",
   "https://x.com/nicbstme/status/2136648764404433020",
   "https://x.com/portertech/status/2113948618814308658",
   "https://x.com/portertech/status/2116791096890294304",
-  "https://x.com/poteto/status/2089369732554404153",
-  "https://x.com/half_of_snow/article/2133902740153831739"
+  "https://x.com/poteto/status/2089369732554404153"
  ]
 }
