@@ -243,6 +243,18 @@
  ],
  "digests": [
   {
+   "title": "开源远程控制 kuku：跨平台远控、持久终端与 MCP 网关（约 6MB 静态 agent）",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201399774",
+   "why": "无桌面 Linux 服务器可跑，专为 Claude Code/Codex/Gemini CLI 与 tmux 优化；评论提醒 P2P 可能被 NAT4 挡、中继体验需实测。",
+   "tags": [
+    "MCP",
+    "Codex",
+    "远程控制"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798464126
+  },
+  {
    "title": "家宽 IP 教程第三篇：分流规则怎么配，让指定应用走指定节点",
    "url": "https://x.com/suversal/article/2113178624291668238",
    "why": "小火箭、QX、Clash 一次讲清按应用分流；手上有家宽/落地节点想只给指定应用用时可直接套，含 Clash Verge 脚本链式前情。",
