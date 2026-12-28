@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "王本聪 (@bencongyyds): \"甲骨文永久免费的 ARM 服务器有多难抢，懂的都懂——热门区域常年没货，手动点到手酸都不一定能蹲到😭 现在根本不用自己",
-   "url": "https://x.com/bencongyyds/status/2131696814638112852",
-   "why": "王本聪 (@bencongyyds): \"甲骨文永久免费的 ARM 服务器有多难抢，懂的都懂——热门区域常年没货，手动点到手酸都不一定能蹲到😭 现在根本不用自己熬夜刷网页了，直接把活丢给 Muse，让它替你 24 小时挂后台盯库存就行🤖 有人在 GitHub 上写好了现成的 Skill，配好之后直接全自动运转：每 60 秒帮你查一次余量 → 只要放货秒建实例 → 抢到了立刻发通知报喜🎉 操作超简单，三步搞定： 👉 把仓库发给 Muse：https://t.co/1kdYPS0rQv 👉 给它发一句：「安装这个 skill，帮我抢甲骨文免费 ARM 机」",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Oracle Cloud free"
-   ],
-   "ts": 1798421807,
-   "source": "x"
-  },
-  {
    "title": "The Local AI Guy (@cobrax91310): \"moved to OCI free tiers 2/12gb 200 gb disk fre",
    "url": "https://x.com/cobrax91310/status/2132482087160811920",
    "why": "The Local AI Guy (@cobrax91310): \"moved to OCI free tiers 2/12gb 200 gb disk free 😍 and before was 4cpu/24g ram legacy offer the best on all market\" | teapawt Martin Tale 🥶🐌 @MartinTale Dec 14 Moved my VPS from DigitalOcean to OVHcloud 🚀 💰 $24 → $10 a month ...and I still got...",
@@ -148,6 +137,7 @@
   "https://www.xiaoheihe.cn/app/bbs/link/201372624",
   "https://x.com/RoundtableSpace/status/2089219420019441906",
   "https://x.com/StudentOffersHQ/status/2128249693826351217",
+  "https://x.com/bencongyyds/status/2131696814638112852",
   "https://x.com/cursor_ai/status/1919846420234031146",
   "https://x.com/grok/status/2117181827110633480",
   "https://x.com/hqmank/status/2061628800157528135",
