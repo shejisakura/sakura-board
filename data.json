@@ -1,11 +1,33 @@
 {
  "status": {
-  "last_poll": 1798485966,
-  "checked": 120,
-  "checked_x": 30,
-  "last_x": 1798485941
+  "last_poll": 1798487619,
+  "checked": 60,
+  "checked_x": 10,
+  "last_x": 1798487619
  },
  "pushes": [
+  {
+   "title": "You're renting your AI agent and your to-do list. Both have $0 open-source versi",
+   "url": "https://x.com/LycorisX666/status/2137434073870053404",
+   "why": "You're renting your AI agent and your to-do list. Both have $0 open-source versions you can run yourself.\n\n3 self-hosted tools worth a look:\n\n1. goose — 58.3k GitHub stars, Apache-2.0. Desktop app + CLI agent, 85+ model providers, or load a local model inside goose for $0 model cost. You only pay a ",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "AI agent open source tool"
+   ],
+   "ts": 1798487619,
+   "source": "x"
+  },
+  {
+   "title": "THIS IS AN ACTUAL GOLDMINE\n\nthis week's best open-source stack in 12 FREE repos\n",
+   "url": "https://x.com/aitoolboxnews/status/2136909963653959873",
+   "why": "THIS IS AN ACTUAL GOLDMINE\n\nthis week's best open-source stack in 12 FREE repos\n\n12 GitHub tools for AI agents, browsers, local inference, and desktop workflows\n\nAgents. Browsers. Inference. Voice. Desktop.\n\n01 Alma (MIT) → Answer coding agents from desktop or phone\nhttps://github.com/yetone/alma\n\n0",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "AI agent open source tool"
+   ],
+   "ts": 1798487619,
+   "source": "x"
+  },
   {
    "title": "实装7个反重力插件避坑：中文界面选agy-powertools，慎装中文插件",
    "url": "https://x.com/CXiaoYiYi/article/2129906341166686543",
