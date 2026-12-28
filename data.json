@@ -7,6 +7,19 @@
  },
  "pushes": [
   {
+   "title": "免费额度合集已过滤：Deepgram $200 语音额度属实，Nutrient $500 已结束",
+   "url": "https://x.com/calbuldelis69/status/2137049639870439857",
+   "why": "逐项核官方页后只留真能拿的：① Deepgram $200 免费额度，官方定价页确认免绑卡、无最低消费、额度不过期，约合 700+ 小时 Nova-3 转写，入口 https://deepgram.com/pricing ；② Devin x ChatGPT 最高 $200/30 天，帖称 1 月 3 日前领取、免绑卡但耗 ChatGPT 额度，入口 https://app.devin.ai/chatgpt （官方页需登录，金额未独立核实）；③ Inworld 语音在 OpenRouter 免费至 12 月 31 日；④ Google Vids 每月至多 25 条免费 AI 视频至 2027-01-31。",
+   "note": "已剔除：Nutrient $500 官方页明示活动已结束（只剩每月 $5 免费）；阿里云国际 $200 要企业电话/公司名/项目站加人工审核；Claude Max 免费月要企业邮箱加主办方审批；Clixad 广告换额度且提示词可能进广告网络，不建议；Arka 100 万 token 为不知名小站、未核实。",
+   "tags": [
+    "免费额度",
+    "Deepgram",
+    "Devin"
+   ],
+   "source": "x",
+   "ts": 1798478864
+  },
+  {
    "title": "E2B Hobby 免费 $100 沙箱额度：可跑 Codex/Agent，最高 8 vCPU/8GiB",
    "url": "https://x.com/ZAMINALIT/status/2137521248565625108",
    "why": "官方定价页已核实：Hobby 免费、一次性 $100 usage credit、10 并发沙箱、单会话最长 1 小时、最高 8 vCPUs/8 GiB RAM，按秒计费。适合给 Codex/自定义 Agent 当隔离执行沙箱。领取入口 https://e2b.dev/pricing ，GitHub/Google 注册。",
