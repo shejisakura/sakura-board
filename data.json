@@ -1,11 +1,33 @@
 {
  "status": {
-  "last_poll": 1798472533,
-  "checked": 60,
-  "checked_x": 0,
-  "last_x": 1798472533
+  "last_poll": 1798474404,
+  "checked": 120,
+  "checked_x": 10,
+  "last_x": 1798474404
  },
  "pushes": [
+  {
+   "title": "48月GPT+正价20X，聊聊我的AI配置和最新羊毛",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201422544",
+   "why": "今天就顺手晒一下我手头现在的 AI 配置，顺便把最近 OpenAI 和谷歌两家还能上车的新活动理一下，想低成本用上的兄弟可以参考下。先说我手里现在的配置：1. GPT 这边我现在主力是一个 48 个月的 Team（后台现在改名叫 Business 套餐了）",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798474404,
+   "source": "xiaoheihe"
+  },
+  {
+   "title": "[cube_喜欢]GPT又送福利了 兄弟们快去",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201470442",
+   "why": "gpt代充 接码 代过首月免费 都可以私信我",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "ai_free"
+   ],
+   "ts": 1798474404,
+   "source": "xiaoheihe"
+  },
   {
    "title": "0基础用DeepSeek画心型流水灯，免费打样教程",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201455724",
