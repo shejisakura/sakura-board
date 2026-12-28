@@ -1,11 +1,77 @@
 {
  "status": {
-  "last_poll": 1798457497,
+  "last_poll": 1798459373,
   "checked": 60,
-  "checked_x": 0,
-  "last_x": 1798457497
+  "checked_x": 20,
+  "last_x": 1798459373
  },
  "pushes": [
+  {
+   "title": "Y Combinator on X: \"YC is partnering with over a dozen companies ... — Jan 16, 2",
+   "url": "https://x.com/ycombinator/status/2012283721857253857",
+   "why": "Y Combinator on X: \"YC is partnering with over a dozen companies ... — Jan 16, 2026 ... ... students attending YC events free credits for AI developer tools! The YC AI Student Starter Pack includes over $20k in Azure & AWS credits ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Azure student credits"
+   ],
+   "ts": 1798459373,
+   "source": "x"
+  },
+  {
+   "title": "Oracle is going to be one of those stocks we look back on in 3 years and wish we",
+   "url": "https://x.com/MilkRoadAI/status/2136477349843751250",
+   "why": "Oracle is going to be one of those stocks we look back on in 3 years and wish we had bought more of.\n\nThe numbers behind $ORCL's AI infrastructure buildout are absolutely insane because in the 12 months ending November 2021, Oracle spent roughly $3.1 billion on CapEx. By November 2024, that number h",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Oracle Cloud free"
+   ],
+   "ts": 1798459373,
+   "source": "x"
+  },
+  {
+   "title": "you don't need to spend money on cloud services just to start learning.\n\nhere ar",
+   "url": "https://x.com/kimhoho215067/status/2136842766311366899",
+   "why": "you don't need to spend money on cloud services just to start learning.\n\nhere are 6 platforms worth checking out if you want to learn and get hands-on experience for free:\n\n1. AWS Skill Builder: Free cloud fundamentals courses.\n2. Microsoft Learn: Free Azure learning paths.\n3. Google Skills: Cloud c",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Oracle Cloud free"
+   ],
+   "ts": 1798459373,
+   "source": "x"
+  },
+  {
+   "title": "Oracle Cloud 免费套餐注册完全指南：环境/ 邮箱/ 地址/ 支付 - X — Sep 15, 2026 ... 适用人群：想开通 Oracle Cl",
+   "url": "https://x.com/Vincent_AINotes/article/2099752607330025513",
+   "why": "Oracle Cloud 免费套餐注册完全指南：环境/ 邮箱/ 地址/ 支付 - X — Sep 15, 2026 ... 适用人群：想开通 Oracle Cloud Always Free （永久免费资源）的中国大陆个人用户 · 预计耗时：顺利的话15 分钟；失败重试则另算 · 成功率关键：环境干净+ ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Oracle Cloud free"
+   ],
+   "ts": 1798459373,
+   "source": "x"
+  },
+  {
+   "title": "Oracle Cloud Momentum Surges 80% in Q2 FY27, Yet Heavy AI Capex Drives - $24.4 B",
+   "url": "https://x.com/marketsday/status/2137062884085764133",
+   "why": "Oracle Cloud Momentum Surges 80% in Q2 FY27, Yet Heavy AI Capex Drives - $24.4 Billion Free Cash Flow - December 27, 2026\n\n🔹 Oracle ( $ORCL) posted strong AI and cloud momentum in fiscal Q2 2027, with cloud revenue jumping 80% year-over-year to  $14.3 billion, though heavy data-center outlays pushed",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Oracle Cloud free"
+   ],
+   "ts": 1798459373,
+   "source": "x"
+  },
+  {
+   "title": "Javier Bits • priv/acc on X: \"Migrating, Oracle Cloud was totally ... — 6 days a",
+   "url": "https://x.com/javierbits/status/2135359021125099956",
+   "why": "Javier Bits • priv/acc on X: \"Migrating, Oracle Cloud was totally ... — 6 days ago ... @ OracleCloud free tier turns out to be quite unreliable, one minute you get compute capacity, the next minute you don't. It's fine to test ...",
+   "note": "未核实，待园崎法子核实后更新",
+   "tags": [
+    "Oracle Cloud free"
+   ],
+   "ts": 1798459373,
+   "source": "x"
+  },
   {
    "title": "dsh-connect-doubao：DSH 接入豆包电脑版额度，仓库开放贡献",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201432628",
