@@ -1,22 +1,11 @@
 {
  "status": {
-  "last_poll": 1798478153,
+  "last_poll": 1798478771,
   "checked": 120,
   "checked_x": 22,
-  "last_x": 1798478153
+  "last_x": 1798478743
  },
  "pushes": [
-  {
-   "title": "Byte Proxies — Oct 21, 2023 ... Now is your chance! With code BDAY45 you save 45",
-   "url": "https://x.com/ByteProxies/status/1715759611762950366",
-   "why": "Byte Proxies — Oct 21, 2023 ... Now is your chance! With code BDAY45 you save 45% on ALL Residential Proxy Orders ... Discount code works only on orders above 10€ / 2GB.",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "residential proxy discount"
-   ],
-   "ts": 1798478153,
-   "source": "x"
-  },
   {
    "title": "Unknown Proxies — Mar 20, 2022 ... ... upcoming drop use our temporary discount ",
    "url": "https://x.com/UnknownProxies/status/1505541728371052550",
@@ -379,6 +368,7 @@
   "https://www.xiaoheihe.cn/app/bbs/link/201470442",
   "https://x.com/0xForce_/status/2131545026249318653",
   "https://x.com/0xnag1/status/2136342078368194605",
+  "https://x.com/ByteProxies/status/1715759611762950366",
   "https://x.com/IPStarProxy/article/2123613485376688562",
   "https://x.com/JohnSimthxe7f/status/2136409497585504675",
   "https://x.com/JulianGoldieSEO/article/2102114796372119633",
