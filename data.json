@@ -47,17 +47,6 @@
    "ts": 1798485994
   },
   {
-   "title": "Codex 插件 / 技能怎么选：热门实测汇总 — # Codex 插件 / 技能怎么选：热门实测汇总 1. 第一次玩 Codex：先搞明白 /plugins ",
-   "url": "https://x.com/PardoCat0406/article/2078816201929863225",
-   "why": "Codex 插件 / 技能怎么选：热门实测汇总 — # Codex 插件 / 技能怎么选：热门实测汇总 1. 第一次玩 Codex：先搞明白 /plugins 怎么打开；然后装 Superpowers 或 grill-me（Matt 那一套）二选一就行。如果你不明白自己的需求，也可以先问问它。 2. 写前端 / 总被过期 API 坑：装 Context7，这个比再装五个所谓效率 skills有用。 3. 经常要上网查现状、爬文档页：装Firecrawl，但要 Key/额度，别第一天就装。 4. 做网页、对着 Figma 还原：去官方插件市场装 Build",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Codex plugin skill"
-   ],
-   "ts": 1798485716,
-   "source": "x"
-  },
-  {
    "title": "Sac on X: \"https://t.co/iy2kkSo9Mn\" / X — # Codex终极武器—skill，让你的Codex从小学生到博士生 ## ",
    "url": "https://x.com/Saccc_c/status/2059484972361056498",
    "why": "Sac on X: \"https://t.co/iy2kkSo9Mn\" / X — # Codex终极武器—skill，让你的Codex从小学生到博士生 ## 一、内置skill安装使用与推荐 Skills 是可复用的任务指令，可以理解为 Codex 的「专项能力」。安装后，当 Codex 遇到对应任务时，就会按照 Skill 中的指引来处理。 Plugins 则可以理解为打包好的能力扩展包，里面通常会包含多个 Skill，也可能提供额外的工具能力或第三方服务连接。 换句话说，安装 skill 是给 Codex 增加某一个具体能力；安装 Plugin 则",
@@ -489,6 +478,7 @@
   "https://x.com/Owen_H9/status/2136941372359967136",
   "https://x.com/Owen_H9/status/2137191017329869012",
   "https://x.com/Owen_H9/status/2137218951323210167",
+  "https://x.com/PardoCat0406/article/2078816201929863225",
   "https://x.com/RoundtableSpace/status/2089219420019441906",
   "https://x.com/StudentOffersHQ/status/2128249693826351217",
   "https://x.com/TechWithTimm/status/2113056432337944891",
