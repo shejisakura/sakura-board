@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "THIS IS AN ACTUAL GOLDMINE\n\nthis week's best open-source stack in 12 FREE repos\n",
-   "url": "https://x.com/aitoolboxnews/status/2136909963653959873",
-   "why": "THIS IS AN ACTUAL GOLDMINE\n\nthis week's best open-source stack in 12 FREE repos\n\n12 GitHub tools for AI agents, browsers, local inference, and desktop workflows\n\nAgents. Browsers. Inference. Voice. Desktop.\n\n01 Alma (MIT) → Answer coding agents from desktop or phone\nhttps://github.com/yetone/alma\n\n0",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "AI agent open source tool"
-   ],
-   "ts": 1798487619,
-   "source": "x"
-  },
-  {
    "title": "实装7个反重力插件避坑：中文界面选agy-powertools，慎装中文插件",
    "url": "https://x.com/CXiaoYiYi/article/2129906341166686543",
    "why": "作者实装7个插件后的取舍：中文界面+额度监控选agy-powertools，美化选Obsidian Prism；评论确认编辑类插件不装桌面端几乎没法用。",
@@ -468,6 +457,7 @@
   "https://x.com/Vincent_AINotes/status/2090294881042239679",
   "https://x.com/XiongP42012/status/2132054924150165858",
   "https://x.com/adspowercn/status/2114978993267188015",
+  "https://x.com/aitoolboxnews/status/2136909963653959873",
   "https://x.com/bebuu_ai/status/2135726348014682253",
   "https://x.com/bencongyyds/status/2131696814638112852",
   "https://x.com/cobrax91310/status/2132482087160811920",
