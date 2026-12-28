@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "gpt再次重置",
-   "url": "https://www.xiaoheihe.cn/app/bbs/link/201392483",
-   "why": "这次Bussiness也同步重置了",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "ai_free"
-   ],
-   "ts": 1798476269,
-   "source": "xiaoheihe"
-  },
-  {
    "title": "0基础用DeepSeek画心型流水灯，免费打样教程",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201455724",
    "why": "DSH/Codex 可用的开源嘉立创 EDA 画板 Skill（github.com/Mouren-Lee/jlceda-board-design）：半离线模式+阶段门禁让 AI 自动画 NE555+CD4017 心型流水灯 PCB，含可直接复制的指令与避坑（豆包不按门禁、评分 D 级）。属 DSH 工具链 Skill 范例，也可画 STM32 核心板等入门小板。",
@@ -349,6 +338,7 @@
   "https://www.xiaoheihe.cn/app/bbs/link/201343588",
   "https://www.xiaoheihe.cn/app/bbs/link/201372624",
   "https://www.xiaoheihe.cn/app/bbs/link/201381523",
+  "https://www.xiaoheihe.cn/app/bbs/link/201392483",
   "https://www.xiaoheihe.cn/app/bbs/link/201393297",
   "https://www.xiaoheihe.cn/app/bbs/link/201394928",
   "https://www.xiaoheihe.cn/app/bbs/link/201395888",
