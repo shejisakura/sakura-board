@@ -47,17 +47,6 @@
    "ts": 1798485994
   },
   {
-   "title": "所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 — # 所有深度用 AI 编程的朋友，这篇 Codex 全景指",
-   "url": "https://x.com/AYi_AInotes/article/2066865618104586525",
-   "why": "所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 — # 所有深度用 AI 编程的朋友，这篇 Codex 全景指南值得存好，架构生态横评和最佳实践一次讲透 ## 二、插件化 + MCP + Skills——这三层才是真正的分水岭 CLI 一行加一个。比如接 Context7（免费开发者文档 MCP），跑这个就行：codex mcp add context7 -- npx -y @upstash/context7-mcp。配置文件默认 ~/.codex/config.toml，想限定到某个项目用项目级的 .c",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "Codex plugin skill"
-   ],
-   "ts": 1798485716,
-   "source": "x"
-  },
-  {
    "title": "Codex 插件 / 技能怎么选：热门实测汇总 — # Codex 插件 / 技能怎么选：热门实测汇总 1. 第一次玩 Codex：先搞明白 /plugins ",
    "url": "https://x.com/PardoCat0406/article/2078816201929863225",
    "why": "Codex 插件 / 技能怎么选：热门实测汇总 — # Codex 插件 / 技能怎么选：热门实测汇总 1. 第一次玩 Codex：先搞明白 /plugins 怎么打开；然后装 Superpowers 或 grill-me（Matt 那一套）二选一就行。如果你不明白自己的需求，也可以先问问它。 2. 写前端 / 总被过期 API 坑：装 Context7，这个比再装五个所谓效率 skills有用。 3. 经常要上网查现状、爬文档页：装Firecrawl，但要 Key/额度，别第一天就装。 4. 做网页、对着 Figma 还原：去官方插件市场装 Build",
@@ -486,6 +475,7 @@
   "https://www.xiaoheihe.cn/app/bbs/link/201470442",
   "https://x.com/0xForce_/status/2131545026249318653",
   "https://x.com/0xnag1/status/2136342078368194605",
+  "https://x.com/AYi_AInotes/article/2066865618104586525",
   "https://x.com/ByteProxies/status/1715759611762950366",
   "https://x.com/IPStarProxy/article/2123613485376688562",
   "https://x.com/JohnSimthxe7f/status/2136409497585504675",
