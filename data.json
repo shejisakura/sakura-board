@@ -7,17 +7,6 @@
  },
  "pushes": [
   {
-   "title": "ComputeDesk has two prices for renting an Nvidia B200 for a year. One's $6.89 an",
-   "url": "https://x.com/Owen_H9/status/2136686568849199592",
-   "why": "ComputeDesk has two prices for renting an Nvidia B200 for a year. One's $6.89 an hour. The other's $4.17.\n\n• $6.89 is its public index, up 34% since late September\n• $4.17 is from a chart its CEO posted Friday, down from about $5.60 in late October\n\nThe index mixes completed deals with the list pric",
-   "note": "未核实，待园崎法子核实后更新",
-   "tags": [
-    "GPU deal price"
-   ],
-   "ts": 1798423700,
-   "source": "x"
-  },
-  {
    "title": "SpaceX is on track to buy about $250B of Nvidia chips in 2027, the New York Time",
    "url": "https://x.com/Owen_H9/status/2137218951323210167",
    "why": "SpaceX is on track to buy about $250B of Nvidia chips in 2027, the New York Times reported Wednesday. Its filings don't show anything close to that yet.\n\n• Firm commitments due in 2027, as of Sept 30: $25.6B\n• GPU lease signed Dec 1: up to $51.3B\n\nThe $25.6B isn't all chips, either. It also covers o",
@@ -160,6 +149,7 @@
   "https://www.xiaoheihe.cn/app/bbs/link/201372624",
   "https://www.xiaoheihe.cn/app/bbs/link/201394928",
   "https://www.xiaoheihe.cn/app/bbs/link/201395888",
+  "https://x.com/Owen_H9/status/2136686568849199592",
   "https://x.com/Owen_H9/status/2136865960900612262",
   "https://x.com/RoundtableSpace/status/2089219420019441906",
   "https://x.com/StudentOffersHQ/status/2128249693826351217",
