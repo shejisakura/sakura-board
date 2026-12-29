@@ -487,6 +487,18 @@
  ],
  "digests": [
   {
+   "title": "手机豆包指挥电脑 Codex 干活：不用虚拟网卡的远程派活土办法",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201539428",
+   "why": "电脑开着豆包+Codex，出门用手机豆包传话派活，避开远程连接的网络麻烦；15条评论里也有人指出手机 ChatGPT/dot 可直接连 Codex，可对比哪条更顺手。",
+   "tags": [
+    "Codex",
+    "远程控制",
+    "方法"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798550507
+  },
+  {
    "title": "约4.6MB 开源 PDF 工具：编辑/转换/批量处理，带面向 Agent 的 MCP 服务器",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201513011",
    "why": "Rust 核心+Tauri 桌面端，含 OCR、签名、加密等，另有命令行与 MCP 接口可让 Agent 直接处理合同/票据/扫描件；评论区已有实测反馈基础需求齐全。",
