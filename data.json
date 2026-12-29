@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798523762,
+  "last_poll": 1798538162,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798523741
+  "last_x": 1798538141
  },
  "pushes": [
+  {
+   "title": "Keenable 搜索 MCP 每月免费10万次（约$400，域名邮箱免绑卡）",
+   "url": "https://x.com/matinzha/status/2137732162761974054",
+   "why": "已核官方定价文档：API Key 组织每月10万次免费请求（搜索与抓正文共用、10次/秒、按开通日每月重置），官方 MCP 可接 Codex/Claude/Gemini CLI 等，超额后$4/千次预付。原帖作者称实测到账，评论区无翻车反馈。",
+   "note": "门槛关键在邮箱：一次性/隐私邮箱官方只给1000次/月，存卡才解锁全量；第三方实测普通免费邮箱也可能只有约1000次，用自有域名邮箱最稳且免绑卡。别开自动充值，额度用完返回402不扣费。无截止时间，属长期免费档但政策可变。",
+   "tags": [
+    "Keenable",
+    "MCP",
+    "免费额度",
+    "Codex"
+   ],
+   "source": "x",
+   "ts": 1798538252
+  },
   {
    "title": "豆包工作模式 DeepSeek 近乎免费，评论补充 WorkBuddy 国际版免费额度",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201518058",
