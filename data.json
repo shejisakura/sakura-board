@@ -1,9 +1,9 @@
 {
  "status": {
-  "last_poll": 1798538162,
+  "last_poll": 1798539962,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798538141
+  "last_x": 1798539941
  },
  "pushes": [
   {
@@ -52,8 +52,8 @@
   {
    "title": "Codex额度今早部分到账、明天还会再重置；Antigravity同步重置Gemini额度",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201524119",
-   "why": "多帖互证：Tibo连续多日重置Codex额度，今早部分账号已恢复、明天（美西12月28日发帖口径）再重置一次；同帖称Antigravity正为所有用户重置Gemini额度且原周刷新不变。love日常用Codex与反重力，现在打开两者查额度即可，趁重置窗口跑重活。",
-   "note": "无需领取/绑卡，自动到账但分批，部分账号可能尚未恢复；帖内另提Step Code桌面版每日限量送额度、每账号限领一次（未核实入口细节）。",
+   "why": "已核实原帖（AI日报12.29）：今早部分账号Codex额度已恢复，Tibo称明天再重置一次（发帖时美西12月28日）；Antigravity正为所有用户重置Gemini额度且原周刷新不变。love日常用Codex与反重力，现在打开两者查额度即可，趁重置窗口跑重活。",
+   "note": "无需领取/绑卡，自动到账但分批，部分账号可能尚未恢复。帖内另提Step Code桌面版每日限量送额度、每账号限领一次、不用订阅，入口在帖内截图。",
    "tags": [
     "Codex",
     "Gemini",
