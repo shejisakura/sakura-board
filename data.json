@@ -1,9 +1,9 @@
 {
  "status": {
-  "last_poll": 1798547162,
+  "last_poll": 1798548965,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798547141
+  "last_x": 1798548940
  },
  "pushes": [
   {
@@ -486,6 +486,18 @@
   }
  ],
  "digests": [
+  {
+   "title": "个人 MCP 网关：所有工具收进一条 MCP 连接，换 Agent 零摩擦",
+   "url": "https://x.com/shcallaway/status/2137509465679409609",
+   "why": "12月28日高热帖（405赞、73回复）：把整个软件生态挂在单个 MCP 网关后，切换 Agent 不用逐个重配，维护从 N² 降到 N=1；对同时用反重力/Codex/DSH 的多工具链很有参考。",
+   "tags": [
+    "MCP",
+    "Agent工作流",
+    "方法"
+   ],
+   "source": "x",
+   "ts": 1798550489
+  },
   {
    "title": "有缓存输入为什么频繁压缩上下文反而更省：32K 上下文做 3D 道具只耗 3% 限额",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201297961",
