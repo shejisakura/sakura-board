@@ -487,6 +487,18 @@
  ],
  "digests": [
   {
+   "title": "DSH 仿 Codex 通知插件 dsh-notice：任务结束 Toast+桌面通知+提示音",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201562107",
+   "why": "作者自研开源插件（GitHub: 00001ym/dsh-notice），会话从运行变为结束时提醒；长任务挂机跑 DSH 时不用盯屏，初代版需自行试兼容性。",
+   "tags": [
+    "DSH",
+    "插件",
+    "Codex"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798550495
+  },
+  {
    "title": "个人 MCP 网关：所有工具收进一条 MCP 连接，换 Agent 零摩擦",
    "url": "https://x.com/shcallaway/status/2137509465679409609",
    "why": "12月28日高热帖（405赞、73回复）：把整个软件生态挂在单个 MCP 网关后，切换 Agent 不用逐个重配，维护从 N² 降到 N=1；对同时用反重力/Codex/DSH 的多工具链很有参考。",
