@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798554363,
+  "last_poll": 1798557965,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798554341
+  "last_x": 1798557941
  },
  "pushes": [
+  {
+   "title": "Devsky 巴黎免费机 4核8G：免绑卡但排队三千多、闲置30分钟回收",
+   "url": "https://x.com/LanzhiAI/status/2137360844425990649",
+   "why": "在 love 的免费服务器范围内：巴黎 4 vCPU/8GB/30GB、Debian 13、邮箱注册不绑卡不要手机号，入口 devsky.cloud；但实用性已大幅缩水，只适合临时跑 Agent/脚本，不能当常开 VPS。",
+   "note": "核实（原帖+评论+linux.do/NodeSeek 实测交叉）：队列已从帖中两千多涨到约3655位、在跑仅约149台；免费机连续30分钟空闲（CPU中位数<0.2%）自动回收，有用户反馈用满约3小时也被收回，不是24小时常开；无公网IPv4（共享/内网IP），不适合搭节点或做站；官方禁止从 VPN/代理/机房IP启动，大陆直连启动是前提；每账号每IP限1台，第二台$0.01/小时别误开；公司12月中旬刚上线、无SLA，重要数据别放。",
+   "tags": [
+    "免费服务器",
+    "VPS",
+    "Devsky"
+   ],
+   "source": "x",
+   "ts": 1798558000
+  },
   {
    "title": "Databricks送最高400美元额度，免费调用ClaudeChatGPT",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201575171",
