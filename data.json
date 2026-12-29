@@ -487,6 +487,18 @@
  ],
  "digests": [
   {
+   "title": "嘉立创 EDA 画板 Skill 让 DeepSeek 出 PCB：低速板可用，强模型慎用",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201433947",
+   "why": "开源 Skill（jlceda-board-design）约束原理图与 PCB 设计，实测出 USB 转换板；21条评论的共识：只适合低压低速板、强模型会被 Skill 限制发挥、导出打板前须读 EDA 检查报告做硬门槛。",
+   "tags": [
+    "Skill",
+    "DeepSeek",
+    "PCB"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798550513
+  },
+  {
    "title": "手机豆包指挥电脑 Codex 干活：不用虚拟网卡的远程派活土办法",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201539428",
    "why": "电脑开着豆包+Codex，出门用手机豆包传话派活，避开远程连接的网络麻烦；15条评论里也有人指出手机 ChatGPT/dot 可直接连 Codex，可对比哪条更顺手。",
