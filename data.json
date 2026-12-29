@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798557965,
+  "last_poll": 1798566966,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798557941
+  "last_x": 1798566943
  },
  "pushes": [
+  {
+   "title": "GPT Business 优惠页有资格、进支付变正价的恢复办法",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201564667",
+   "why": "作者称变正价是卡被拒后旧支付会话未销毁；把支付页链接交给 DS 检查优惠资格并生成带登录态的 0 元支付长链后，可恢复 0 元 5 个 Team 席位。评论区有人反馈已能重新进入优惠，作者称亲测可支付；也有人反馈 DS 拒绝查询，并非保证成功。",
+   "note": "前提：账号本身已有 GPT Business 优惠资格，无资格不要硬套；仍需可用支付卡，评论提到 Bybit 卡。截止时间未明。付款前务必核对金额确为 0 元再确认，避免按正价扣款。",
+   "tags": [
+    "ChatGPT",
+    "GPT Business",
+    "Codex",
+    "AI免费"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798567020
+  },
   {
    "title": "Devsky 巴黎免费机 4核8G：免绑卡但排队三千多、闲置30分钟回收",
    "url": "https://x.com/LanzhiAI/status/2137360844425990649",
