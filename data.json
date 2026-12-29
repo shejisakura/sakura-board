@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798502162,
+  "last_poll": 1798512967,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798502141
+  "last_x": 1798512943
  },
  "pushes": [
+  {
+   "title": "Codex 圣诞额度五连重置：今早已第四轮，明天还有一轮",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201520217",
+   "why": "帖子列出 2026-12-26 至 12-29 每日清晨的四轮全局重置（全部用户），并称明天（12-30）还有第五轮；评论区多名用户佐证天天重置，今天不用省额度。love 日常用 Codex，值得趁重置把重活排上。",
+   "note": "门槛：已有 Codex 账号自动生效，无需领取/绑卡。注意评论区提醒 5 小时窗口限额仍在，有人反馈额度消耗变快；明天第五轮为帖子转述官方消息，未见确切时刻。",
+   "tags": [
+    "Codex",
+    "额度重置",
+    "AI免费"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798513005
+  },
   {
    "title": "AMD 中国站 Token Factory 免费 API：DeepSeek/Qwen/GLM/MiMo",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201497964",
