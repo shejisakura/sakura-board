@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798512967,
+  "last_poll": 1798514762,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798512943
+  "last_x": 1798514740
  },
  "pushes": [
+  {
+   "title": "Codex将于29号16点到30号16点之间再次重置",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201525249",
+   "why": "今早05:11反重力Gemini额度已回满、08:00前Codex已重置；Tibo又确认将再重置一次，北京时间12月29日16:00至30日16:00之间随时落地，现有额度可放开用不必省。",
+   "note": "无新增门槛，已有Codex/反重力账号自动生效；确切重置时刻未公布，只给了上述24小时窗口。",
+   "tags": [
+    "Codex",
+    "Antigravity",
+    "额度重置"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798514793
+  },
   {
    "title": "Codex 圣诞额度五连重置：今早已第四轮，明天还有一轮",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201520217",
