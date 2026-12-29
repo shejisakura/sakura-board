@@ -1,11 +1,25 @@
 {
  "status": {
-  "last_poll": 1798552564,
+  "last_poll": 1798554363,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798552540
+  "last_x": 1798554341
  },
  "pushes": [
+  {
+   "title": "Databricks送最高400美元额度，免费调用ClaudeChatGPT",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201575171",
+   "why": "已核实官方试用页：Databricks Trial 为28天、最高$400额度、无需绑卡，可用于平台计算与大模型API（帖子截图含Claude/GPT模型列表）；对日常用AI工具链的你是一笔可白嫖的大额额度。入口 databricks.com/try-databricks，选Trial不要选Free Edition（Free无$400）。",
+   "note": "门槛：无需绑卡，工作邮箱更易拿满额度，个人邮箱可能受限；模型可用性随工作区区域变化，开通后先在工作区确认。风险提示：不要绑自己的AWS/Marketplace（试用后可能自动转按量付费、云资源另收费），优先选Serverless；不加支付方式时到期自动暂停、不扣费。28天到期即失效，开通后别放过期。帖子暂无评论翻车。",
+   "tags": [
+    "AI免费额度",
+    "Databricks",
+    "Claude",
+    "GPT"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798554399
+  },
   {
    "title": "硅基流动邀请注册实名双方各得¥16代金券，附DSH接入填法",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201549098",
