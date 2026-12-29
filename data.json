@@ -1,11 +1,26 @@
 {
  "status": {
-  "last_poll": 1798521962,
+  "last_poll": 1798523762,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798521941
+  "last_x": 1798523741
  },
  "pushes": [
+  {
+   "title": "豆包工作模式 DeepSeek 近乎免费，评论补充 WorkBuddy 国际版免费额度",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201518058",
+   "why": "作者实测数日称豆包工作模式里 DeepSeek 几乎相当于免费，新模型也可打折用，Kimi k3.2flash 智力不错且额度消耗明显低于 k2.8/k3/k3.1pro；可配合此前看板上的 dsh-connect-doubao 把豆包额度接入 DSH。评论另有两名用户称 WorkBuddy 国际版可免费使用 DeepSeek v4.1 flash 与 Kimi k3.2flash，国内网络可直连，适合作为 DSH 的备用免费额度来源。",
+   "note": "门槛与截止：豆包活动作者称好像 12 月 31 日截止（未给出官方链接，属帖内说法），需豆包账号；k3.2flash 有时会长时间思考、反复检查核验。WorkBuddy 国际版评论称仅需邮箱注册、有限额，未提绑卡；免费额度与模型以注册后页面为准。评论区无失效/翻车反馈。",
+   "tags": [
+    "DeepSeek",
+    "豆包",
+    "WorkBuddy",
+    "DSH",
+    "免费额度"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798523810
+  },
   {
    "title": "Codex额度今早部分到账、明天还会再重置；Antigravity同步重置Gemini额度",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201524119",
