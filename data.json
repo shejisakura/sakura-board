@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798566966,
+  "last_poll": 1798593963,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798566943
+  "last_x": 1798593942
  },
  "pushes": [
+  {
+   "title": "NVIDIA Nemotron 3.5 Super VL 免费 API：262K 上下文多模态",
+   "url": "https://x.com/aloneyue1988/status/2137581819520549362",
+   "why": "官方 build.nvidia.com 开放免费 API：注册 NVIDIA 账号加入免费 Developer Program，Generate API Key 即可；OpenAI 兼容格式，Base URL https://integrate.api.nvidia.com/v1，模型 ID nvidia/nemotron-3.5-super-vl-120b-a12b，可接 Cherry Studio 等客户端。262K 上下文，支持图文视频理解、函数调用。",
+   "note": "门槛：需 NVIDIA 账号，未提绑卡；国内访问需自备网络（日本节点可走）。原帖作者自承未完成实际调用测试，免费额度与限速以官方页为准，免费档随时可能调整，只适合试用/日常任务，别当主力。",
+   "tags": [
+    "免费API",
+    "NVIDIA",
+    "Nemotron"
+   ],
+   "source": "x",
+   "ts": 1798594048
+  },
   {
    "title": "GPT Business 优惠页有资格、进支付变正价的恢复办法",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201564667",
