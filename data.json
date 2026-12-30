@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798595763,
+  "last_poll": 1798599364,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798595742
+  "last_x": 1798599342
  },
  "pushes": [
+  {
+   "title": "GPT/Codex额度今早已重置，据称圣诞假期最后一次",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201628371",
+   "why": "楼主PRO用户确认北京时间今早9:50重置已落地，评论区无翻车；据Tibo说法这是圣诞假期连续5天重置的最后一次，提醒别一次把一周额度耗光。",
+   "note": "仅帖内PRO用户实测确认，Plus等档位请自行核对账户额度；据称为假期最后一次重置，后续恢复常规周期。",
+   "tags": [
+    "Codex",
+    "额度重置",
+    "GPT"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798599384
+  },
   {
    "title": "Codex第五轮重置已到账，暂时最后一波",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201627113",
