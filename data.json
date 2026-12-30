@@ -608,6 +608,18 @@
  ],
  "digests": [
   {
+   "title": "DSH Skill 一键打包市场更新到 1.3.5：4316 个 Skill 补上权限影响分级",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201667964",
+   "why": "解决 DSH 找 Skill 要翻推荐站、GitHub 合集再研究安装打包的分散流程；作者已给权限范围分级，挑选时优先标注“安全”的。原帖 201654700 评论 9 条，这是作者置顶的最新版帖子。",
+   "tags": [
+    "DSH",
+    "Skill",
+    "插件"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798636864
+  },
+  {
    "title": "减少 Codex/反重力流量消耗：截图别让 Agent 反复读原图（反重力自建 image-keeper 插件思路）",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201567967",
    "why": "直击 love 的日常：Agent read_file 看 2~6MB 高清截图会把原图塞进上下文、每轮推理都背着走。帖子给了 Codex 与反重力各自的省流量做法，可复制对应段落发给 Agent 照做；评论仅 2 条，属实操帖非热帖，安装前先看清插件来源。",
