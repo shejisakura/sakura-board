@@ -608,6 +608,18 @@
  ],
  "digests": [
   {
+   "title": "Google Colab CLI 官方开源：终端/反重力里调免费 Colab GPU，带 colab-operator Skill 与 MCP",
+   "url": "https://x.com/JupiterWang0512/status/2137819915327615137",
+   "why": "已核官方仓库 googlecolab/google-colab-cli（Apache-2.0）：uv tool install google-colab-cli，仅 Linux/macOS；agy plugin install 可装进 Antigravity（bundled colab-operator skill + Colab MCP Server）。免费档 GPU 型号/时长受 Colab 配额限制、非保证，Windows 需 WSL。",
+   "tags": [
+    "反重力",
+    "MCP",
+    "免费GPU"
+   ],
+   "source": "x",
+   "ts": 1798636878
+  },
+  {
    "title": "Codex 额度重置前可试的一条：让 AI 审计近 30 天用量，把重复劳动沉淀成 Skills",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201663462",
    "why": "64 评论热帖，本质是 5 条提示词，其中第 3 条最对 love 胃口：分析最浪费 Token 的操作与低效提示词、自动化流程整理成可复用 Skills、给出优化前后消耗对比。其余几条偏泛（赚钱/改变命运），只取这一条即可。",
