@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798593963,
+  "last_poll": 1798595763,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798593942
+  "last_x": 1798595742
  },
  "pushes": [
+  {
+   "title": "Codex第五轮重置已到账，暂时最后一波",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201627113",
+   "why": "love 日常用 Codex。帖子称 Tibo 拍板北京时间12月30日上午10点前全员重置，评论区多位用户已确认「刚重置了/又重置了」，额度紧可趁这波把活干完。",
+   "note": "无需领取操作，已有 Codex 账号自动生效，以自己账号额度显示为准；作者称这是一段时间内最后一次节日连发重置。忽略作者评论区的 Plus/Pro 代充广告。",
+   "tags": [
+    "Codex",
+    "额度重置",
+    "AI免费额度"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798595792
+  },
   {
    "title": "NVIDIA Nemotron 3.5 Super VL 免费 API：262K 上下文多模态",
    "url": "https://x.com/aloneyue1988/status/2137581819520549362",
