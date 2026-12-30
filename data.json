@@ -608,6 +608,18 @@
  ],
  "digests": [
   {
+   "title": "反重力官方更新：插件桌面/网页同步、远程会话分叉、远程聊天里可用交互式 MCP Apps",
+   "url": "https://x.com/antigravity/status/2138005673271075090",
+   "why": "官方账号发布，2139 赞高热：Marketplace 插件装一次即在桌面与远程 Agent 间同步（带 hooks 的插件在桌面激活前会暂停待本地审查），另有增强文件查看器与远程会话分叉。对 love 多端用反重力直接有用。",
+   "tags": [
+    "反重力",
+    "插件",
+    "MCP"
+   ],
+   "source": "x",
+   "ts": 1798636884
+  },
+  {
    "title": "Google Colab CLI 官方开源：终端/反重力里调免费 Colab GPU，带 colab-operator Skill 与 MCP",
    "url": "https://x.com/JupiterWang0512/status/2137819915327615137",
    "why": "已核官方仓库 googlecolab/google-colab-cli（Apache-2.0）：uv tool install google-colab-cli，仅 Linux/macOS；agy plugin install 可装进 Antigravity（bundled colab-operator skill + Colab MCP Server）。免费档 GPU 型号/时长受 Colab 配额限制、非保证，Windows 需 WSL。",
