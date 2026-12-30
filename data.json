@@ -608,6 +608,18 @@
  ],
  "digests": [
   {
+   "title": "Codex 额度重置前可试的一条：让 AI 审计近 30 天用量，把重复劳动沉淀成 Skills",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201663462",
+   "why": "64 评论热帖，本质是 5 条提示词，其中第 3 条最对 love 胃口：分析最浪费 Token 的操作与低效提示词、自动化流程整理成可复用 Skills、给出优化前后消耗对比。其余几条偏泛（赚钱/改变命运），只取这一条即可。",
+   "tags": [
+    "Codex",
+    "Skill",
+    "省Token"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798636871
+  },
+  {
    "title": "DSH Skill 一键打包市场更新到 1.3.5：4316 个 Skill 补上权限影响分级",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201667964",
    "why": "解决 DSH 找 Skill 要翻推荐站、GitHub 合集再研究安装打包的分散流程；作者已给权限范围分级，挑选时优先标注“安全”的。原帖 201654700 评论 9 条，这是作者置顶的最新版帖子。",
