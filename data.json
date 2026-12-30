@@ -1,9 +1,9 @@
 {
  "status": {
-  "last_poll": 1798633564,
+  "last_poll": 1798635365,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798633542
+  "last_x": 1798635342
  },
  "pushes": [
   {
@@ -607,6 +607,18 @@
   }
  ],
  "digests": [
+  {
+   "title": "减少 Codex/反重力流量消耗：截图别让 Agent 反复读原图（反重力自建 image-keeper 插件思路）",
+   "url": "https://www.xiaoheihe.cn/app/bbs/link/201567967",
+   "why": "直击 love 的日常：Agent read_file 看 2~6MB 高清截图会把原图塞进上下文、每轮推理都背着走。帖子给了 Codex 与反重力各自的省流量做法，可复制对应段落发给 Agent 照做；评论仅 2 条，属实操帖非热帖，安装前先看清插件来源。",
+   "tags": [
+    "Codex",
+    "反重力",
+    "省Token"
+   ],
+   "source": "xiaoheihe",
+   "ts": 1798636858
+  },
   {
    "title": "嘉立创 EDA 画板 Skill 让 DeepSeek 出 PCB：低速板可用，强模型慎用",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201433947",
