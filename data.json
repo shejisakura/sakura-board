@@ -1,11 +1,24 @@
 {
  "status": {
-  "last_poll": 1798599364,
+  "last_poll": 1798606565,
   "checked": 120,
   "checked_x": 40,
-  "last_x": 1798599342
+  "last_x": 1798606542
  },
  "pushes": [
+  {
+   "title": "KmerHosting 免费 VPS：不绑卡给 root，但配置极小",
+   "url": "https://x.com/linkeverythingy/status/2137768717559685319",
+   "why": "12月29日帖称：邮箱注册申请、不用信用卡，每账号一台；1核/256MB/3GB盘 LXC、法国机房、月流量3GB超限速、200Mbps，给 root 与 SSH，30天内登录一次即可、无需每月续期或晒图。适合探针/小脚本，不适合做主力节点。",
+   "note": "门槛与风险：需审核1-24小时、名额有限可能排队；共享IPv4且仅一个SSH端口，无快照需自备备份，30天不用停机、60天删数据。作者自称未注册未实测，大陆能否注册及网络质量未确认，以官网为准：https://kmerhosting.com/services/free-vps",
+   "tags": [
+    "免费VPS",
+    "不绑卡",
+    "服务器"
+   ],
+   "source": "x",
+   "ts": 1798606633
+  },
   {
    "title": "GPT/Codex额度今早已重置，据称圣诞假期最后一次",
    "url": "https://www.xiaoheihe.cn/app/bbs/link/201628371",
